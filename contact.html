@@ -1,2289 +1,530 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Contact AIM Opex Solutions | Engineering Consultancy & Training</title>
-
-    <meta name="description"
-        content="Contact AIM Opex Solutions for engineering consultancy, welding engineering support, industrial technical services, and professional technical training enquiries.">
-
-    <meta name="keywords"
-        content="Contact AIM Opex Solutions, engineering consultancy enquiry, welding consultancy, technical training enquiry, CSWIP coaching">
-
+    <title>Contact AIM Opex Solutions | Engineering Consultancy & Technical Training</title>
+    <meta name="description" content="Contact AIM Opex Solutions for engineering consultancy, welding engineering support, industrial technical services, and professional technical training enquiries.">
+    <meta name="keywords" content="Contact AIM Opex Solutions, engineering consultancy enquiry, welding engineering support, CSWIP coaching, technical training, NDT training">
     <meta name="author" content="AIM Opex Solutions">
-
     <link rel="canonical" href="https://www.yourdomain.com/contact.html">
-
     <meta name="theme-color" content="#0b1728">
 
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-        rel="stylesheet">
-
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-        rel="stylesheet">
-
-    <!-- Google Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
-
         :root {
             --navy: #0b1728;
-            --navy-light: #13243a;
+            --navy-deep: #06111f;
+            --navy-light: #142b43;
             --blue: #24476b;
-            --steel: #6f849a;
-            --gold: #d5a64a;
-            --gold-light: #e8c46f;
-            --white: #ffffff;
-            --light: #f4f7fa;
+            --steel: #71869b;
+            --red: #d83232;
+            --red-light: #f04b4b;
+            --white: #fff;
+            --light: #f1f4f7;
             --text: #475569;
-            --border: #e3e9ef;
+            --muted: #94a3b8;
+            --border: #dce3ea;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            color: var(--text);
-            background: white;
-            overflow-x: hidden;
-        }
-
-        h1, h2, h3, h4, h5 {
-            font-family: 'Manrope', sans-serif;
-        }
-
-        a {
-            text-decoration: none;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; color: var(--text); background: #fff; overflow-x: hidden; }
+        h1, h2, h3, h4, h5 { font-family: 'Manrope', sans-serif; }
+        a { text-decoration: none; }
 
         /* NAVBAR */
-
-        .navbar {
-            background: rgba(11, 23, 40, 0.97);
-            padding: 17px 0;
-            transition: 0.3s;
-        }
-
-        .navbar.scrolled {
-            padding: 11px 0;
-            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
-        }
-
-        .brand-logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .brand-mark {
-            width: 45px;
-            height: 45px;
-            border-radius: 8px;
-            background: var(--gold);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            color: var(--navy);
-            font-family: 'Manrope', sans-serif;
-            font-weight: 800;
-            font-size: 18px;
-        }
-
-        .brand-name {
-            color: white;
-            font-size: 16px;
-            font-weight: 800;
-            line-height: 1.2;
-        }
-
-        .brand-name small {
-            display: block;
-            color: #aab8c8;
-            font-size: 10px;
-            letter-spacing: 2px;
-            margin-top: 4px;
-            font-weight: 500;
-        }
-
-        .navbar-nav {
-            align-items: center;
-            gap: 6px;
-        }
-
-        .navbar .nav-link {
-            color: #cbd5e1;
-            font-size: 13px;
-            font-weight: 500;
-            padding: 10px 14px !important;
-            transition: 0.3s;
-        }
-
-        .navbar .nav-link:hover,
-        .navbar .nav-link.active {
-            color: var(--gold);
-        }
-
-        .nav-cta {
-            background: var(--gold);
-            color: var(--navy) !important;
-            padding: 11px 19px !important;
-            border-radius: 5px;
-            font-weight: 700 !important;
-            margin-left: 10px;
-        }
-
-        .nav-cta:hover {
-            background: var(--gold-light);
-        }
-
-        .navbar-toggler {
-            border: 1px solid #53657a;
-        }
-
-        .navbar-toggler:focus {
-            box-shadow: none;
-        }
-
-        .navbar-toggler-icon {
-            filter: invert(1);
-        }
-
-        /* BUTTONS */
-
-        .btn-gold {
-            background: var(--gold);
-            color: var(--navy);
-            border: 1px solid var(--gold);
-            padding: 14px 25px;
-            font-size: 13px;
-            font-weight: 700;
-            border-radius: 5px;
-            transition: 0.3s;
-        }
-
-        .btn-gold:hover {
-            background: var(--gold-light);
-            border-color: var(--gold-light);
-            color: var(--navy);
-            transform: translateY(-2px);
-        }
+        .navbar { background: rgba(8,18,32,.94); backdrop-filter: blur(12px); padding: 16px 0; transition: .3s; }
+        .navbar.scrolled { background: #fff; padding: 10px 0; box-shadow: 0 5px 25px rgba(0,0,0,.1); }
+        .brand-logo { display: flex; align-items: center; gap: 12px; }
+        .brand-mark { width: 44px; height: 44px; border-radius: 5px; background: var(--red); display: flex; align-items: center; justify-content: center; color: #fff; font: 800 17px 'Manrope',sans-serif; }
+        .brand-name { color: #fff; font: 800 15px/1.2 'Manrope',sans-serif; }
+        .brand-name small { display: block; color: #aab8c8; font: 500 9px 'Inter',sans-serif; letter-spacing: 1.7px; margin-top: 5px; }
+        .navbar-nav { align-items: center; gap: 5px; }
+        .navbar .nav-link { color: #d1d9e2; font-size: 13px; font-weight: 600; padding: 10px 13px !important; transition: .25s; }
+        .navbar .nav-link:hover, .navbar .nav-link.active { color: var(--red-light); }
+        .nav-cta { background: var(--red); color: #fff !important; padding: 11px 18px !important; border-radius: 4px; margin-left: 8px; }
+        .nav-cta:hover { background: var(--red-light); }
+        .navbar.scrolled .brand-name { color: var(--navy); }
+        .navbar.scrolled .brand-name small { color: #64748b; }
+        .navbar.scrolled .nav-link:not(.nav-cta) { color: var(--navy); }
+        .navbar.scrolled .nav-link:hover, .navbar.scrolled .nav-link.active { color: var(--red); }
+        .navbar-toggler { border: 1px solid #718096; }
+        .navbar-toggler:focus { box-shadow: none; }
+        .navbar-toggler-icon { filter: invert(1); }
+        .navbar.scrolled .navbar-toggler-icon { filter: none; }
 
         /* HERO */
-
         .contact-hero {
-            min-height: 420px;
-            display: flex;
-            align-items: center;
-            position: relative;
-
-            background:
-                linear-gradient(90deg,
-                    rgba(8, 18, 32, 0.96),
-                    rgba(8, 18, 32, 0.72)),
-                url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=2000&q=85');
-
-            background-size: cover;
-            background-position: center;
-            padding: 120px 0 75px;
+            min-height: 430px; display: flex; align-items: center; position: relative; overflow: hidden;
+            padding: 125px 0 80px;
+            background: linear-gradient(90deg,rgba(5,15,29,.97),rgba(5,15,29,.83) 58%,rgba(5,15,29,.48)),
+            url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=2000&q=85');
+            background-size: cover; background-position: center;
         }
+        .contact-hero::after { content: "AIM"; position: absolute; right: 4%; bottom: -70px; font: 800 clamp(180px,27vw,360px)/1 'Manrope',sans-serif; color: rgba(255,255,255,.045); pointer-events: none; }
+        .hero-content { position: relative; z-index: 2; max-width: 780px; }
+        .eyebrow, .section-label { color: var(--red); font-size: 11px; letter-spacing: 2.5px; font-weight: 800; text-transform: uppercase; margin-bottom: 17px; display: inline-flex; align-items: center; gap: 10px; }
+        .eyebrow { color: #ff6565; margin-bottom: 22px; }
+        .eyebrow::before { content: ""; width: 30px; height: 2px; background: var(--red); }
+        .contact-hero h1 { color: #fff; font-size: clamp(38px,5vw,62px); line-height: 1.13; font-weight: 800; margin-bottom: 20px; }
+        .contact-hero h1 span { color: #f04b4b; }
+        .contact-hero p { color: #c5d0dd; font-size: 15px; line-height: 1.9; max-width: 650px; margin: 0; }
+        .hero-line { position: absolute; bottom: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg,var(--red),rgba(216,50,50,.2),transparent 80%); }
 
-        .hero-content {
-            max-width: 760px;
+        /* GENERAL */
+        .section-padding { padding: 85px 0; }
+        .section-heading { color: var(--navy); font-size: clamp(28px,3.5vw,42px); font-weight: 800; line-height: 1.22; margin-bottom: 16px; }
+        .section-description { color: var(--text); font-size: 14px; line-height: 1.9; }
+        .section-label { margin-bottom: 15px; }
+
+        /* CONTACT AREA */
+        .contact-section { background: var(--light); }
+        .contact-intro { max-width: 650px; margin-bottom: 38px; }
+        .contact-info-panel {
+            height: 100%; padding: 38px; color: #fff; border-radius: 5px; position: relative; overflow: hidden;
+            background: linear-gradient(145deg,#0b1728,#142b43);
         }
-
-        .eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--gold);
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            font-size: 11px;
-            font-weight: 700;
-            margin-bottom: 23px;
-        }
-
-        .eyebrow::before {
-            content: "";
-            width: 32px;
-            height: 2px;
-            background: var(--gold);
-        }
-
-        .contact-hero h1 {
-            color: white;
-            font-size: clamp(36px, 5vw, 60px);
-            line-height: 1.15;
-            font-weight: 800;
-            margin-bottom: 22px;
-        }
-
-        .contact-hero h1 span {
-            color: var(--gold);
-        }
-
-        .contact-hero p {
-            color: #c5d0dd;
-            font-size: 15px;
-            line-height: 1.9;
-            max-width: 650px;
-        }
-
-        .hero-bottom-line {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            height: 4px;
-            width: 100%;
-            background: linear-gradient(90deg, var(--gold), transparent 75%);
-        }
-
-        /* COMMON */
-
-        .section-padding {
-            padding: 90px 0;
-        }
-
-        .section-label {
-            color: var(--gold);
-            font-size: 11px;
-            letter-spacing: 2.5px;
-            font-weight: 800;
-            text-transform: uppercase;
-            margin-bottom: 16px;
-        }
-
-        .section-heading {
-            color: var(--navy);
-            font-size: clamp(28px, 3.5vw, 42px);
-            font-weight: 800;
-            line-height: 1.25;
-            margin-bottom: 18px;
-        }
-
-        .section-description {
-            font-size: 14px;
-            line-height: 1.9;
-            color: var(--text);
-        }
-
-        /* CONTACT DETAILS */
-
-        .contact-section {
-            background: var(--light);
-        }
-
-        .contact-info-card {
-            background: var(--navy);
-            padding: 38px;
-            border-radius: 9px;
-            height: 100%;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .contact-info-card::after {
-            content: "";
-            position: absolute;
-            width: 250px;
-            height: 250px;
-            border: 1px solid rgba(213,166,74,0.13);
-            border-radius: 50%;
-            bottom: -130px;
-            right: -100px;
-        }
-
-        .contact-info-card h3 {
-            color: white;
-            font-size: 25px;
-            font-weight: 800;
-            margin-bottom: 14px;
-        }
-
-        .contact-info-card > p {
-            color: #b9c7d6;
-            font-size: 13px;
-            line-height: 1.9;
-            margin-bottom: 35px;
-        }
-
-        .contact-detail {
-            display: flex;
-            gap: 17px;
-            align-items: flex-start;
-            margin-bottom: 27px;
-            position: relative;
-            z-index: 1;
-        }
-
-        .contact-detail-icon {
-            min-width: 44px;
-            height: 44px;
-            border-radius: 6px;
-            background: rgba(213,166,74,0.13);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            color: var(--gold);
-            font-size: 18px;
-        }
-
-        .contact-detail h5 {
-            color: white;
-            font-size: 13px;
-            font-weight: 800;
-            margin-bottom: 6px;
-        }
-
-        .contact-detail p,
-        .contact-detail a {
-            color: #b9c7d6;
-            font-size: 12px;
-            line-height: 1.8;
-            margin: 0;
-            overflow-wrap: anywhere;
-        }
-
-        .contact-detail a:hover {
-            color: var(--gold);
-        }
-
-        .contact-social {
-            display: flex;
-            gap: 10px;
-            margin-top: 35px;
-            position: relative;
-            z-index: 1;
-        }
-
-        .contact-social a {
-            width: 39px;
-            height: 39px;
-            border: 1px solid rgba(255,255,255,0.2);
-            border-radius: 5px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            transition: 0.3s;
-        }
-
-        .contact-social a:hover {
-            background: var(--gold);
-            border-color: var(--gold);
-            color: var(--navy);
-        }
+        .contact-info-panel::after { content: ""; position: absolute; width: 270px; height: 270px; border: 1px solid rgba(216,50,50,.18); border-radius: 50%; right: -100px; bottom: -120px; box-shadow: 0 0 0 35px rgba(216,50,50,.035),0 0 0 70px rgba(216,50,50,.025); }
+        .contact-info-panel > * { position: relative; z-index: 1; }
+        .contact-info-panel h3 { font-size: 23px; font-weight: 800; margin-bottom: 13px; }
+        .contact-info-panel > p { color: #b9c7d6; font-size: 13px; line-height: 1.85; margin-bottom: 30px; }
+        .info-item { display: flex; gap: 15px; align-items: flex-start; padding: 18px 0; border-top: 1px solid rgba(255,255,255,.1); }
+        .info-icon { flex: 0 0 42px; width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 4px; background: rgba(216,50,50,.15); color: #ff6565; font-size: 18px; }
+        .info-item h5 { color: #fff; font-size: 13px; font-weight: 800; margin-bottom: 6px; }
+        .info-item p, .info-item a { color: #b9c7d6; font-size: 12px; line-height: 1.7; margin: 0; overflow-wrap: anywhere; }
+        .info-item a:hover { color: #ff6565; }
+        .contact-social { display: flex; gap: 10px; margin-top: 25px; }
+        .contact-social a { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.2); color: #fff; display: flex; align-items: center; justify-content: center; border-radius: 4px; transition: .25s; }
+        .contact-social a:hover { background: var(--red); border-color: var(--red); transform: translateY(-3px); }
 
         /* FORM */
+        .contact-form-card { background: #fff; padding: 40px; border: 1px solid var(--border); border-radius: 5px; box-shadow: 0 18px 50px rgba(11,23,40,.06); }
+        .form-heading { color: var(--navy); font-size: 23px; font-weight: 800; margin-bottom: 8px; }
+        .form-subheading { color: #718096; font-size: 13px; line-height: 1.7; margin-bottom: 28px; }
+        .form-label { display: block; color: #26384d; font-size: 12px; font-weight: 700; margin-bottom: 9px; }
+        .form-control, .form-select { min-height: 49px; border: 1px solid #dce3ea; border-radius: 3px; padding: 12px 14px; color: #26384d; font-size: 13px; background-color: #fbfcfd; }
+        .form-control:focus, .form-select:focus { border-color: var(--red); box-shadow: 0 0 0 3px rgba(216,50,50,.09); background: #fff; }
+        textarea.form-control { min-height: 135px; resize: vertical; }
+        .form-check-input { border-color: #b8c4d0; }
+        .form-check-input:checked { background-color: var(--red); border-color: var(--red); }
+        .form-check-input:focus { box-shadow: 0 0 0 3px rgba(216,50,50,.1); }
+        .consent-label { color: #64748b; font-size: 11px; line-height: 1.7; }
+        .submit-btn { width: 100%; min-height: 52px; background: var(--red); border: 1px solid var(--red); color: #fff; border-radius: 3px; font-size: 13px; font-weight: 800; letter-spacing: .3px; transition: .25s; }
+        .submit-btn:hover { background: var(--navy); border-color: var(--navy); transform: translateY(-2px); }
+        .form-note { color: #94a3b8; font-size: 10px; line-height: 1.6; margin-top: 13px; }
+        .success-message { display: none; padding: 13px 15px; border-left: 3px solid #198754; background: #edf8f1; color: #17633c; font-size: 12px; line-height: 1.7; margin-bottom: 20px; }
 
-        .contact-form-card {
-            background: white;
-            border-radius: 9px;
-            padding: 42px;
-            box-shadow: 0 15px 45px rgba(11,23,40,0.06);
-            border: 1px solid var(--border);
-        }
-
-        .form-heading {
-            color: var(--navy);
-            font-size: 25px;
-            font-weight: 800;
-            margin-bottom: 10px;
-        }
-
-        .form-intro {
-            font-size: 13px;
-            color: var(--steel);
-            line-height: 1.8;
-            margin-bottom: 30px;
-        }
-
-        .form-label {
-            font-size: 12px;
-            color: var(--navy);
-            font-weight: 700;
-            margin-bottom: 9px;
-        }
-
-        .form-control,
-        .form-select {
-            border: 1px solid var(--border);
-            border-radius: 5px;
-            padding: 13px 14px;
-            font-size: 13px;
-            color: var(--navy);
-            background-color: #fbfcfd;
-            transition: 0.3s;
-        }
-
-        .form-control:focus,
-        .form-select:focus {
-            border-color: var(--gold);
-            box-shadow: 0 0 0 3px rgba(213,166,74,0.12);
-            background: white;
-        }
-
-        .form-control::placeholder {
-            color: #a5b0bd;
-        }
-
-        textarea.form-control {
-            resize: vertical;
-            min-height: 130px;
-        }
-
-        .form-check-input:checked {
-            background-color: var(--navy);
-            border-color: var(--navy);
-        }
-
-        .form-check-input:focus {
-            box-shadow: 0 0 0 3px rgba(213,166,74,0.15);
-        }
-
-        .form-check-label {
-            font-size: 12px;
-            color: var(--text);
-        }
-
-        .form-note {
-            font-size: 11px;
-            color: var(--steel);
-            line-height: 1.7;
-        }
-
-        .submit-btn {
-            width: 100%;
-            padding: 15px;
-            border: none;
-            border-radius: 5px;
-            background: var(--gold);
-            color: var(--navy);
-            font-size: 13px;
-            font-weight: 800;
-            transition: 0.3s;
-        }
-
-        .submit-btn:hover {
-            background: var(--gold-light);
-            transform: translateY(-2px);
-        }
-
-        /* ENQUIRY TYPES */
-
-        .enquiry-section {
-            background: white;
-        }
-
-        .enquiry-card {
-            border: 1px solid var(--border);
-            padding: 30px;
-            border-radius: 8px;
-            height: 100%;
-            transition: 0.3s;
-        }
-
-        .enquiry-card:hover {
-            border-color: var(--gold);
-            box-shadow: 0 15px 35px rgba(11,23,40,0.06);
-            transform: translateY(-5px);
-        }
-
-        .enquiry-card i {
-            color: var(--gold);
-            font-size: 27px;
-            margin-bottom: 20px;
-            display: block;
-        }
-
-        .enquiry-card h4 {
-            color: var(--navy);
-            font-size: 18px;
-            font-weight: 800;
-            margin-bottom: 12px;
-        }
-
-        .enquiry-card p {
-            font-size: 13px;
-            line-height: 1.85;
-            margin-bottom: 18px;
-        }
-
-        .enquiry-card a {
-            color: var(--blue);
-            font-size: 12px;
-            font-weight: 800;
-        }
-
-        .enquiry-card a:hover {
-            color: var(--gold);
-        }
+        /* ENQUIRY STRIP */
+        .enquiry-strip { background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--red); padding: 22px 25px; margin-top: 25px; }
+        .enquiry-strip h4 { color: var(--navy); font-size: 15px; font-weight: 800; margin-bottom: 7px; }
+        .enquiry-strip p { color: #64748b; font-size: 12px; line-height: 1.7; margin: 0; }
 
         /* FAQ */
-
-        .faq-section {
-            background: var(--light);
-        }
-
-        .accordion-item {
-            border: 1px solid var(--border);
-            border-radius: 6px !important;
-            margin-bottom: 12px;
-            overflow: hidden;
-        }
-
-        .accordion-button {
-            padding: 19px 20px;
-            color: var(--navy);
-            font-family: 'Manrope', sans-serif;
-            font-size: 14px;
-            font-weight: 700;
-            background: white;
-            box-shadow: none !important;
-        }
-
-        .accordion-button:not(.collapsed) {
-            background: var(--navy);
-            color: white;
-        }
-
-        .accordion-button::after {
-            background-size: 13px;
-        }
-
-        .accordion-button:not(.collapsed)::after {
-            filter: brightness(0) invert(1);
-        }
-
-        .accordion-body {
-            font-size: 13px;
-            line-height: 1.9;
-            color: var(--text);
-            padding: 20px;
-        }
+        .faq-section { background: #fff; }
+        .accordion-item { border: 1px solid var(--border); border-radius: 3px !important; margin-bottom: 12px; overflow: hidden; }
+        .accordion-button { color: var(--navy); font: 700 13px 'Manrope',sans-serif; padding: 19px 20px; box-shadow: none !important; background: #fff; }
+        .accordion-button:not(.collapsed) { color: var(--red); background: #fff; }
+        .accordion-button::after { background-size: 14px; }
+        .accordion-body { color: #64748b; font-size: 12px; line-height: 1.85; padding: 0 20px 20px; }
 
         /* CTA */
-
-        .cta-section {
-            background: var(--navy);
-            padding: 70px 0;
-        }
-
-        .cta-section h2 {
-            color: white;
-            font-size: clamp(27px, 3vw, 38px);
-            font-weight: 800;
-            margin-bottom: 15px;
-        }
-
-        .cta-section p {
-            color: #b9c7d6;
-            font-size: 14px;
-            line-height: 1.9;
-            max-width: 650px;
-            margin: 0 auto 25px;
-        }
+        .cta-section { background: linear-gradient(110deg,rgba(5,15,29,.97),rgba(13,31,50,.92)),url('https://images.unsplash.com/photo-1567789884555-7d4c2c0e4d9f?auto=format&fit=crop&w=1600&q=85'); background-size: cover; background-position: center; padding: 65px 0; border-top: 4px solid var(--red); }
+        .cta-section h2 { color: #fff; font-size: clamp(27px,3vw,38px); font-weight: 800; margin-bottom: 13px; }
+        .cta-section p { color: #c5d0dd; font-size: 13px; line-height: 1.8; max-width: 680px; margin: 0 auto 25px; }
 
         /* FOOTER */
+        footer { background: #060f1c; padding: 60px 0 23px; border-top: 3px solid var(--red); }
+        .footer-about { color: #9eafc1; font-size: 12px; line-height: 1.9; margin-top: 20px; max-width: 340px; }
+        .footer-heading { color: #fff; font-size: 14px; font-weight: 800; margin-bottom: 20px; }
+        .footer-links { list-style: none; padding: 0; margin: 0; }
+        .footer-links li { margin-bottom: 12px; }
+        .footer-links a { color: #9eafc1; font-size: 12px; transition: .25s; }
+        .footer-links a:hover { color: #ff6565; padding-left: 4px; }
+        .footer-contact { color: #9eafc1; font-size: 12px; line-height: 2; }
+        .footer-contact i { color: var(--red); margin-right: 8px; }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,.09); margin-top: 40px; padding-top: 20px; display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+        .footer-bottom p { color: #75869a; font-size: 10px; margin: 0; }
 
-        footer {
-            background: #07111f;
-            padding: 60px 0 25px;
-        }
+        /* FLOATING WHATSAPP */
+        .whatsapp-float { position: fixed; right: 23px; bottom: 24px; width: 57px; height: 57px; border-radius: 50%; background: #20bd5a; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 29px; z-index: 1000; box-shadow: 0 7px 22px rgba(0,0,0,.22); transition: .25s; }
+        .whatsapp-float:hover { background: #159447; color: #fff; transform: translateY(-4px); }
+        .whatsapp-float::before { content: ""; position: absolute; inset: -5px; border: 2px solid rgba(32,189,90,.45); border-radius: 50%; animation: waPulse 2s infinite; }
+        @keyframes waPulse { 0% { transform: scale(.9); opacity: .8; } 100% { transform: scale(1.35); opacity: 0; } }
+        .wa-tooltip { position: absolute; right: 68px; background: #fff; color: #26384d; font-size: 11px; font-weight: 700; padding: 8px 12px; border-radius: 3px; white-space: nowrap; opacity: 0; visibility: hidden; transition: .2s; box-shadow: 0 4px 15px rgba(0,0,0,.12); }
+        .whatsapp-float:hover .wa-tooltip { opacity: 1; visibility: visible; }
 
-        .footer-about {
-            color: #9eafc1;
-            font-size: 13px;
-            line-height: 1.9;
-            margin-top: 22px;
-            max-width: 340px;
-        }
-
-        .footer-heading {
-            color: white;
-            font-size: 15px;
-            font-weight: 800;
-            margin-bottom: 22px;
-        }
-
-        .footer-links {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .footer-links li {
-            margin-bottom: 13px;
-        }
-
-        .footer-links a {
-            color: #9eafc1;
-            font-size: 13px;
-            transition: 0.3s;
-        }
-
-        .footer-links a:hover {
-            color: var(--gold);
-            padding-left: 4px;
-        }
-
-        .footer-bottom {
-            border-top: 1px solid rgba(255,255,255,0.09);
-            margin-top: 40px;
-            padding-top: 22px;
-            display: flex;
-            justify-content: space-between;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .footer-bottom p {
-            color: #75869a;
-            font-size: 11px;
-            margin: 0;
-        }
-
-        /* BACK TO TOP */
-
-        .back-to-top {
-            position: fixed;
-            right: 22px;
-            bottom: 22px;
-            width: 45px;
-            height: 45px;
-            background: var(--gold);
-            color: var(--navy);
-            border-radius: 5px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 18px;
-            z-index: 999;
-            opacity: 0;
-            visibility: hidden;
-            transition: 0.3s;
-        }
-
-        .back-to-top.show {
-            opacity: 1;
-            visibility: visible;
-        }
-
-        /* ANIMATIONS */
-
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.8s ease, transform 0.8s ease;
-        }
-
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .delay-1 {
-            transition-delay: 0.15s;
-        }
-
-        .delay-2 {
-            transition-delay: 0.3s;
-        }
-
-        /* RESPONSIVE */
+        .reveal { opacity: 0; transform: translateY(25px); transition: opacity .7s ease,transform .7s ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .delay-1 { transition-delay: .12s; }
+        .delay-2 { transition-delay: .24s; }
 
         @media (max-width: 991px) {
-
-            .navbar-nav {
-                align-items: flex-start;
-                padding-top: 18px;
-            }
-
-            .nav-cta {
-                margin-left: 0;
-                margin-top: 10px;
-            }
-
-            .section-padding {
-                padding: 70px 0;
-            }
-
+            .navbar-nav { align-items: flex-start; padding-top: 15px; }
+            .navbar-collapse { background: #fff; padding: 14px 18px 18px; margin-top: 12px; border-radius: 4px; box-shadow: 0 12px 30px rgba(0,0,0,.15); }
+            .navbar .nav-link:not(.nav-cta) { color: var(--navy); }
+            .navbar .nav-link:hover, .navbar .nav-link.active { color: var(--red); }
+            .nav-cta { display: inline-block; margin: 8px 0 0; }
+            .contact-info-panel { padding: 30px; }
         }
-
         @media (max-width: 767px) {
-
-            .contact-hero {
-                min-height: 370px;
-                padding: 110px 0 65px;
-            }
-
-            .contact-hero h1 {
-                font-size: 37px;
-            }
-
-            .contact-hero p {
-                font-size: 13px;
-            }
-
-            .section-padding {
-                padding: 60px 0;
-            }
-
-            .contact-info-card {
-                padding: 28px;
-            }
-
-            .contact-form-card {
-                padding: 25px 20px;
-            }
-
-            .form-heading {
-                font-size: 22px;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                text-align: center;
-            }
-
+            .contact-hero { min-height: 390px; padding: 115px 0 65px; background-position: 62% center; }
+            .contact-hero h1 { font-size: 37px; }
+            .contact-hero p { font-size: 13px; }
+            .contact-hero::after { font-size: 165px; right: -8%; bottom: -15px; }
+            .section-padding { padding: 65px 0; }
+            .contact-info-panel, .contact-form-card { padding: 25px; }
+            .form-heading { font-size: 21px; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+            .whatsapp-float { width: 53px; height: 53px; right: 17px; bottom: 18px; }
+            .wa-tooltip { display: none; }
         }
-
         @media (prefers-reduced-motion: reduce) {
-
-            *,
-            *::before,
-            *::after {
-                scroll-behavior: auto !important;
-                animation-duration: 0.01ms !important;
-                transition-duration: 0.01ms !important;
-            }
-
+            *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+            .reveal { opacity: 1; transform: none; }
         }
-
-
-/* FLOATING WHATSAPP BUTTON */
-
-.whatsapp-float {
-    position: fixed;
-    right: 25px;
-    bottom: 25px;
-    width: 60px;
-    height: 60px;
-    background: #25D366;
-    color: #ffffff;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 30px;
-    z-index: 9999;
-    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.35);
-    transition: 0.3s ease;
-    animation: whatsappPulse 2.5s infinite;
-}
-
-.whatsapp-float:hover {
-    background: #1ebe5d;
-    color: white;
-    transform: translateY(-5px) scale(1.05);
-}
-
-.whatsapp-tooltip {
-    position: absolute;
-    right: 72px;
-    background: var(--navy);
-    color: white;
-    padding: 9px 15px;
-    font-size: 12px;
-    font-weight: 600;
-    border-radius: 5px;
-    white-space: nowrap;
-    opacity: 0;
-    visibility: hidden;
-    transition: 0.3s;
-}
-
-.whatsapp-float:hover .whatsapp-tooltip {
-    opacity: 1;
-    visibility: visible;
-}
-
-@keyframes whatsappPulse {
-    0% {
-        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
-    }
-
-    70% {
-        box-shadow: 0 0 0 13px rgba(37, 211, 102, 0);
-    }
-
-    100% {
-        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
-    }
-}
-
-@media(max-width:576px) {
-    .whatsapp-float {
-        width: 55px;
-        height: 55px;
-        left: 17px;
-        bottom: 17px;
-        font-size: 27px;
-    }
-}
-
-@media(prefers-reduced-motion:reduce) {
-    .whatsapp-float {
-        animation: none;
-    }
-}
-
-/* PREMIUM CONTACT FORM */
-
-.contact-form-card {
-    background: #ffffff;
-    border: 1px solid #e8edf2;
-    border-radius: 12px;
-    padding: 42px;
-    box-shadow: 0 20px 60px rgba(11, 23, 40, 0.07);
-    position: relative;
-    overflow: hidden;
-}
-
-.contact-form-card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: linear-gradient(90deg, var(--gold), #f1d18a, var(--gold));
-}
-
-.form-heading {
-    color: var(--navy);
-    font-size: 27px;
-    font-weight: 800;
-    margin-bottom: 9px;
-    letter-spacing: -0.7px;
-}
-
-.form-intro {
-    font-size: 13px;
-    color: #8290a0;
-    line-height: 1.8;
-    margin-bottom: 28px;
-}
-
-/* FORM LABELS */
-
-.form-label {
-    font-size: 12px;
-    color: #24364b;
-    font-weight: 700;
-    margin-bottom: 9px;
-    letter-spacing: 0.2px;
-}
-
-.form-label span {
-    color: #d69e35;
-}
-
-/* INPUT FIELDS */
-
-.form-control,
-.form-select {
-    min-height: 49px;
-    border: 1px solid #e1e7ed;
-    border-radius: 6px;
-    padding: 13px 15px;
-    font-size: 13px;
-    color: var(--navy);
-    background-color: #f9fbfd;
-    transition: all 0.3s ease;
-}
-
-.form-control:hover,
-.form-select:hover {
-    border-color: #c7d1dc;
-}
-
-.form-control:focus,
-.form-select:focus {
-    border-color: var(--gold);
-    background: white;
-    box-shadow: 0 0 0 4px rgba(213, 166, 74, 0.12);
-    outline: none;
-}
-
-.form-control::placeholder {
-    color: #a5b0bd;
-    font-size: 12px;
-}
-
-textarea.form-control {
-    min-height: 145px;
-    line-height: 1.7;
-    resize: vertical;
-}
-
-/* FORM GROUP SPACING */
-
-.contact-form-card .row.g-3 {
-    --bs-gutter-y: 21px;
-}
-
-.contact-form-card .form-check {
-    display: flex;
-    align-items: flex-start;
-    gap: 9px;
-    padding-left: 1.7em;
-}
-
-.form-check-input {
-    margin-top: 3px;
-    border-color: #cbd5df;
-}
-
-.form-check-input:checked {
-    background-color: var(--navy);
-    border-color: var(--navy);
-}
-
-.form-check-input:focus {
-    box-shadow: 0 0 0 3px rgba(213, 166, 74, 0.15);
-}
-
-.form-check-label {
-    font-size: 12px;
-    line-height: 1.7;
-    color: #68788a;
-}
-
-.form-note {
-    font-size: 11px;
-    color: #8b98a7;
-    line-height: 1.7;
-}
-
-/* PREMIUM SUBMIT BUTTON */
-
-.submit-btn {
-    width: 100%;
-    min-height: 54px;
-    border: 0;
-    border-radius: 6px;
-    background: var(--navy);
-    color: white;
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 0.4px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    transition: all 0.3s ease;
-}
-
-.submit-btn i {
-    color: var(--gold);
-    transition: transform 0.3s ease;
-}
-
-.submit-btn:hover {
-    background: #1b3553;
-    transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(11, 23, 40, 0.18);
-}
-
-.submit-btn:hover i {
-    transform: translateX(5px);
-}
-
-.submit-btn:disabled {
-    opacity: 0.7;
-    cursor: not-allowed;
-    transform: none;
-}
-
-/* SUCCESS MESSAGE */
-
-#successMessage {
-    border: 1px solid #b9dfc5;
-    border-radius: 7px;
-    padding: 16px;
-    font-size: 13px;
-    line-height: 1.7;
-}
-
-/* MOBILE */
-
-@media(max-width:767px) {
-    .contact-form-card {
-        padding: 27px 19px;
-        border-radius: 9px;
-    }
-
-    .form-heading {
-        font-size: 23px;
-    }
-
-    .contact-form-card .row.g-3 {
-        --bs-gutter-y: 16px;
-    }
-}
-
-
-
     </style>
-
 </head>
 
 <body>
-
-
     <!-- NAVBAR -->
-
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-
         <div class="container">
-
             <a class="navbar-brand brand-logo" href="index.html">
-
                 <div class="brand-mark">AIM</div>
-
-                <div class="brand-name">
-                    AIM Opex Solutions
-                    <small>ENGINEERING & TECHNICAL SERVICES</small>
-                </div>
-
+                <div class="brand-name">AIM Opex Solutions<small>ENGINEERING & TECHNICAL SERVICES</small></div>
             </a>
-
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#mainNavbar"
-                aria-controls="mainNavbar" aria-expanded="false"
-                aria-label="Toggle navigation">
-
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
-
             </button>
-
             <div class="collapse navbar-collapse" id="mainNavbar">
-
                 <ul class="navbar-nav ms-auto">
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="about.html">About Us</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link active" href="contact.html">Contact Us</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link nav-cta" href="#enquiryForm">
-                            Send Enquiry
-                            <i class="bi bi-arrow-right ms-1"></i>
-                        </a>
-                    </li>
-
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link nav-cta" href="#contactFormSection">Let's Talk <i class="bi bi-arrow-right ms-1"></i></a></li>
                 </ul>
-
             </div>
-
         </div>
-
     </nav>
 
-
     <!-- HERO -->
-
     <section class="contact-hero">
-
         <div class="container">
-
             <div class="hero-content reveal">
-
-                <div class="eyebrow">Get In Touch</div>
-
-                <h1>
-                    Let's Discuss Your<br>
-                    <span>Technical Requirements.</span>
-                </h1>
-
-                <p>
-                    Whether you are looking for engineering consultancy,
-                    technical support, or professional training, share
-                    your requirements with us. We would be pleased to
-                    understand how we can assist.
-                </p>
-
+                <div class="eyebrow">Contact AIM Opex Solutions</div>
+                <h1>Let's Discuss Your<br><span>Technical Requirements.</span></h1>
+                <p>Whether you are looking for engineering consultancy, welding technical support, or professional training, share your requirements with us. We will help you identify the next step.</p>
             </div>
-
         </div>
-
-        <div class="hero-bottom-line"></div>
-
+        <div class="hero-line"></div>
     </section>
 
-
-    <!-- CONTACT FORM & DETAILS -->
-
-    <section class="contact-section section-padding" id="enquiryForm">
-
+    <!-- CONTACT DETAILS + FORM -->
+    <section class="contact-section section-padding" id="contactFormSection">
         <div class="container">
-
-            <div class="text-center mb-5 reveal">
-
-                <div class="section-label">Contact AIM Opex Solutions</div>
-
-                <h2 class="section-heading">
-                    How Can We Assist You?
-                </h2>
-
-                <p class="section-description mx-auto" style="max-width:650px;">
-                    Tell us a little about your requirements. Select the
-                    relevant enquiry category and provide your details.
-                </p>
-
+            <div class="contact-intro reveal">
+                <div class="section-label">Get in Touch</div>
+                <h2 class="section-heading">Tell Us What You Need</h2>
+                <p class="section-description">Send us your enquiry using the form. Please include relevant project, technical, or training details so we can understand your requirements.</p>
             </div>
-
 
             <div class="row g-4 align-items-stretch">
-
-                <!-- CONTACT INFORMATION -->
-
                 <div class="col-lg-5 reveal">
+                    <div class="contact-info-panel">
+                        <h3>Connect With Our Team</h3>
+                        <p>For engineering support, industrial consultancy, and technical learning enquiries, reach out through the contact details below.</p>
 
-                    <div class="contact-info-card">
-
-                        <h3>Let's Start a Conversation</h3>
-
-                        <p>
-                            Connect with us for engineering consultancy,
-                            welding technical support, or professional
-                            development programmes.
-                        </p>
-
-
-                        <div class="contact-detail">
-
-                            <div class="contact-detail-icon">
-                                <i class="bi bi-envelope"></i>
-                            </div>
-
+                        <div class="info-item">
+                            <div class="info-icon"><i class="bi bi-envelope"></i></div>
                             <div>
-
-                                <h5>Email Us</h5>
-
-                                <a href="mailto:info@aimopexsolutions.com">
-                                    info@aimopexsolutions.com
-                                </a>
-
+                                <h5>Email</h5>
+                                <a href="mailto:info@aimopexsolutions.com">info@aimopexsolutions.com</a>
                             </div>
-
                         </div>
 
-
-                        <div class="contact-detail">
-
-                            <div class="contact-detail-icon">
-                                <i class="bi bi-chat-dots"></i>
-                            </div>
-
+                        <div class="info-item">
+                            <div class="info-icon"><i class="bi bi-chat-dots"></i></div>
                             <div>
-
-                                <h5>WhatsApp Enquiry</h5>
-
-                                <a href="https://wa.me/REPLACE_WITH_NUMBER"
-                                    target="_blank" rel="noopener">
-                                    Chat with us on WhatsApp
-                                </a>
-
+                                <h5>Consultancy & Training</h5>
+                                <p>Share your requirement and preferred mode of communication through the enquiry form.</p>
                             </div>
-
                         </div>
 
-
-                        <div class="contact-detail">
-
-                            <div class="contact-detail-icon">
-                                <i class="bi bi-briefcase"></i>
-                            </div>
-
+                        <div class="info-item">
+                            <div class="info-icon"><i class="bi bi-globe2"></i></div>
                             <div>
-
-                                <h5>Engineering Consultancy</h5>
-
-                                <p>
-                                    Technical requirements, project support,
-                                    welding engineering, and documentation.
-                                </p>
-
+                                <h5>Service Approach</h5>
+                                <p>Online and on-site support, subject to programme and project requirements.</p>
                             </div>
-
                         </div>
-
-
-                        <div class="contact-detail">
-
-                            <div class="contact-detail-icon">
-                                <i class="bi bi-mortarboard"></i>
-                            </div>
-
-                            <div>
-
-                                <h5>Technical Education</h5>
-
-                                <p>
-                                    Professional coaching, technical learning,
-                                    and customised industrial training.
-                                </p>
-
-                            </div>
-
-                        </div>
-
 
                         <div class="contact-social">
-
-                            <!-- Add confirmed social profile URLs here -->
-
-                            <a href="mailto:info@aimopexsolutions.com"
-                                aria-label="Email">
-
-                                <i class="bi bi-envelope"></i>
-
-                            </a>
-
-                            <a href="https://wa.me/REPLACE_WITH_NUMBER"
-                                target="_blank" rel="noopener"
-                                aria-label="WhatsApp">
-
-                                <i class="bi bi-whatsapp"></i>
-
-                            </a>
-
+                            <a href="mailto:info@aimopexsolutions.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
                         </div>
-
                     </div>
-
                 </div>
-
-
-                <!-- ENQUIRY FORM -->
 
                 <div class="col-lg-7 reveal delay-1">
-
                     <div class="contact-form-card">
+                        <h3 class="form-heading">Send an Enquiry</h3>
+                        <p class="form-subheading">Complete the details below. Fields marked with * are required.</p>
 
-                        <h3 class="form-heading">
-                            Submit Your Enquiry
-                        </h3>
+                        <div class="success-message" id="successMessage" role="status">
+                            <i class="bi bi-check-circle-fill me-2"></i>
+                            Thank you. Your enquiry has been submitted. We will get back to you.
+                        </div>
 
-                        <p class="form-intro">
-                            Please complete the form below. Fields marked
-                            with * are required.
-                        </p>
-
-
-                        <!--
-                        IMPORTANT:
-                        Replace the form action with your FormSubmit
-                        endpoint or another working form backend.
-                        -->
-
-                        <form id="contactForm"
-                            action="https://formsubmit.co/YOUR_EMAIL_ADDRESS"
-                            method="POST">
-
-                            <!-- FormSubmit Settings -->
-
-                            <input type="hidden" name="_subject"
-                                value="New Enquiry - AIM Opex Solutions">
-
-                            <input type="hidden" name="_template"
-                                value="table">
-
-                            <input type="hidden" name="_captcha"
-                                value="true">
-
-                            <input type="hidden" name="_next"
-                                value="https://www.yourdomain.com/contact.html?submitted=true">
-
+                        <form id="contactForm" action="https://formsubmit.co/info@aimopexsolutions.com" method="POST">
+                            <input type="hidden" name="_subject" value="New Enquiry - AIM Opex Solutions Website">
+                            <input type="hidden" name="_template" value="table">
+                            <input type="hidden" name="_captcha" value="true">
+                            <input type="hidden" name="_next" value="https://www.yourdomain.com/contact.html?submitted=true">
 
                             <div class="row g-3">
-
-                                <!-- Name -->
-
                                 <div class="col-md-6">
-
-                                    <label class="form-label" for="fullName">
-                                        Full Name *
-                                    </label>
-
-                                    <input type="text"
-                                        class="form-control"
-                                        id="fullName"
-                                        name="Full Name"
-                                        placeholder="Enter your full name"
-                                        autocomplete="name"
-                                        required>
-
+                                    <label class="form-label" for="fullName">Full Name *</label>
+                                    <input class="form-control" type="text" id="fullName" name="Full Name" placeholder="Your full name" autocomplete="name" required>
                                 </div>
-
-
-                                <!-- Email -->
-
                                 <div class="col-md-6">
-
-                                    <label class="form-label" for="email">
-                                        Email Address *
-                                    </label>
-
-                                    <input type="email"
-                                        class="form-control"
-                                        id="email"
-                                        name="Email"
-                                        placeholder="Enter your email"
-                                        autocomplete="email"
-                                        required>
-
+                                    <label class="form-label" for="email">Email Address *</label>
+                                    <input class="form-control" type="email" id="email" name="Email" placeholder="name@example.com" autocomplete="email" required>
                                 </div>
-
-
-                                <!-- Phone -->
-
                                 <div class="col-md-6">
-
-                                    <label class="form-label" for="phone">
-                                        Contact Number *
-                                    </label>
-
-                                    <input type="tel"
-                                        class="form-control"
-                                        id="phone"
-                                        name="Contact Number"
-                                        placeholder="Include country code"
-                                        autocomplete="tel"
-                                        required>
-
+                                    <label class="form-label" for="phone">Contact Number</label>
+                                    <input class="form-control" type="tel" id="phone" name="Contact Number" placeholder="Include country code" autocomplete="tel">
                                 </div>
-
-
-                                <!-- Organisation -->
-
                                 <div class="col-md-6">
-
-                                    <label class="form-label" for="organisation">
-                                        Company / Organisation
-                                    </label>
-
-                                    <input type="text"
-                                        class="form-control"
-                                        id="organisation"
-                                        name="Company / Organisation"
-                                        placeholder="Company or organisation name"
-                                        autocomplete="organization">
-
+                                    <label class="form-label" for="company">Company / Organisation</label>
+                                    <input class="form-control" type="text" id="company" name="Company / Organisation" placeholder="Company or organisation">
                                 </div>
-
-
-                                <!-- Enquiry Type -->
-
-                                <div class="col-12">
-
-                                    <label class="form-label" for="enquiryType">
-                                        Enquiry Category *
-                                    </label>
-
-                                    <select class="form-select"
-                                        id="enquiryType"
-                                        name="Enquiry Category"
-                                        required>
-
-                                        <option value="">Select your enquiry type</option>
-
-                                        <option value="Engineering & Industrial Consultancy">
-                                            Engineering & Industrial Consultancy
-                                        </option>
-
-                                        <option value="Technical Education & Training">
-                                            Technical Education & Training
-                                        </option>
-
-                                        <option value="General Enquiry">
-                                            General Enquiry
-                                        </option>
-
-                                        <option value="Other">
-                                            Other
-                                        </option>
-
+                                <div class="col-md-6">
+                                    <label class="form-label" for="category">Enquiry Category *</label>
+                                    <select class="form-select" id="category" name="Enquiry Category" required>
+                                        <option value="" selected disabled>Select enquiry type</option>
+                                        <option value="Engineering & Industrial Consultancy">Engineering & Industrial Consultancy</option>
+                                        <option value="Technical Education & Training">Technical Education & Training</option>
+                                        <option value="General Enquiry">General Enquiry</option>
                                     </select>
-
                                 </div>
-
-
-                                <!-- Service -->
-
-                                <div class="col-12">
-
-                                    <label class="form-label" for="service">
-                                        Specific Service / Area of Interest
-                                    </label>
-
-                                    <select class="form-select"
-                                        id="service"
-                                        name="Specific Service">
-
-                                        <option value="">
-                                            Select a service (optional)
-                                        </option>
-
-                                        <optgroup label="Engineering & Industrial Consultancy">
-
-                                            <option>WPS / PQR Development & Review</option>
-
-                                            <option>Welder & Welding Operator Qualification</option>
-
-                                            <option>ASME / API / AWS / EN / ISO Code Support</option>
-
-                                            <option>ISO 3834-2 / EN 1090 Consultancy</option>
-
-                                            <option>Welding Engineering Support</option>
-
-                                            <option>NDT Technical Support</option>
-
-                                        </optgroup>
-
-                                        <optgroup label="Technical Education & Training">
-
-                                            <option>CSWIP 3.1 Preparatory Coaching</option>
-
-                                            <option>Welding Engineering Education</option>
-
-                                            <option>Welding Inspection & NDT Fundamentals</option>
-
-                                            <option>Industrial Technical Training</option>
-
-                                            <option>Technical Interview Preparation</option>
-
-                                        </optgroup>
-
-                                        <option>Other / Not Sure</option>
-
+                                <div class="col-md-6">
+                                    <label class="form-label" for="service">Specific Service</label>
+                                    <select class="form-select" id="service" name="Specific Service">
+                                        <option value="" selected>Select a service</option>
+                                        <option>WPS / PQR Development & Review</option>
+                                        <option>Welder Qualification Support</option>
+                                        <option>Welding Engineering Support</option>
+                                        <option>Codes & Standards Interpretation</option>
+                                        <option>ISO 3834-2 / EN 1090 Consultancy</option>
+                                        <option>NDT / Inspection Technical Support</option>
+                                        <option>CSWIP 3.1 Preparatory Coaching</option>
+                                        <option>Welding Engineering Education</option>
+                                        <option>Technical Interview Preparation</option>
+                                        <option>Customised Technical Training</option>
+                                        <option>Other</option>
                                     </select>
-
                                 </div>
-
-
-                                <!-- Message -->
-
                                 <div class="col-12">
-
-                                    <label class="form-label" for="message">
-                                        Tell Us About Your Requirements *
-                                    </label>
-
-                                    <textarea class="form-control"
-                                        id="message"
-                                        name="Message"
-                                        placeholder="Briefly describe your project, technical requirements, training needs, or questions..."
-                                        required></textarea>
-
+                                    <label class="form-label" for="message">Your Message *</label>
+                                    <textarea class="form-control" id="message" name="Message" placeholder="Briefly describe your project, technical requirement, or training interest..." required></textarea>
                                 </div>
-
-
-                                <!-- Consent -->
-
                                 <div class="col-12">
-
                                     <div class="form-check">
-
-                                        <input class="form-check-input"
-                                            type="checkbox"
-                                            id="consent"
-                                            name="Consent"
-                                            value="Agreed"
-                                            required>
-
-                                        <label class="form-check-label"
-                                            for="consent">
-
-                                            I agree to be contacted regarding
-                                            my enquiry.
-
-                                        </label>
-
+                                        <input class="form-check-input" type="checkbox" id="consent" required>
+                                        <label class="form-check-label consent-label" for="consent">I agree to be contacted by AIM Opex Solutions regarding this enquiry.</label>
                                     </div>
-
                                 </div>
-
-
-                                <!-- Submit -->
-
-                                <div class="col-12 mt-3">
-
-                                    <button type="submit" class="submit-btn"
-                                        id="submitBtn">
-
-                                        Submit Enquiry
-
-                                        <i class="bi bi-arrow-right ms-2"></i>
-
-                                    </button>
-
-                                    <p class="form-note mt-3 mb-0">
-                                        Your information will be used to
-                                        respond to your enquiry.
-                                    </p>
-
+                                <div class="col-12">
+                                    <button type="submit" class="submit-btn" id="submitBtn">Submit Enquiry <i class="bi bi-arrow-right ms-2"></i></button>
+                                    <p class="form-note">Your information will be used only to respond to your enquiry. Please do not include confidential project documents or sensitive personal information in this form.</p>
                                 </div>
-
                             </div>
-
                         </form>
-
-                        <div id="successMessage"
-                            class="alert alert-success mt-4"
-                            style="display:none;">
-
-                            <i class="bi bi-check-circle-fill me-2"></i>
-
-                            Thank you! Your enquiry has been submitted.
-
-                        </div>
-
                     </div>
 
+                    <div class="enquiry-strip">
+                        <h4><i class="bi bi-info-circle me-2" style="color:var(--red)"></i>Planning a technical engagement?</h4>
+                        <p>For project-based support, include the applicable code or standard, project scope, and expected timeline where available. For training enquiries, mention the subject and intended participant level.</p>
+                    </div>
                 </div>
-
             </div>
-
         </div>
-
     </section>
-
-
-    <!-- ENQUIRY CATEGORIES -->
-
-    <section class="enquiry-section section-padding">
-
-        <div class="container">
-
-            <div class="text-center mb-5 reveal">
-
-                <div class="section-label">How We Can Help</div>
-
-                <h2 class="section-heading">
-                    Choose the Right Support
-                </h2>
-
-                <p class="section-description mx-auto"
-                    style="max-width:650px;">
-
-                    We provide two specialised service divisions
-                    designed to address different professional
-                    and industrial requirements.
-
-                </p>
-
-            </div>
-
-
-            <div class="row g-4">
-
-                <div class="col-md-6 reveal">
-
-                    <div class="enquiry-card">
-
-                        <i class="bi bi-gear-wide-connected"></i>
-
-                        <h4>Engineering & Industrial Consultancy</h4>
-
-                        <p>
-                            Looking for welding engineering assistance,
-                            WPS/PQR support, welder qualification,
-                            technical documentation, or industrial
-                            consultancy?
-                        </p>
-
-                        <a href="#enquiryForm"
-                            class="select-enquiry"
-                            data-type="Engineering & Industrial Consultancy">
-
-                            Request a Consultation
-
-                            <i class="bi bi-arrow-right ms-1"></i>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-6 reveal delay-1">
-
-                    <div class="enquiry-card">
-
-                        <i class="bi bi-mortarboard"></i>
-
-                        <h4>Technical Education & Training</h4>
-
-                        <p>
-                            Interested in CSWIP 3.1 preparatory coaching,
-                            welding inspection, NDT fundamentals,
-                            or customised technical training?
-                        </p>
-
-                        <a href="#enquiryForm"
-                            class="select-enquiry"
-                            data-type="Technical Education & Training">
-
-                            Enquire About Training
-
-                            <i class="bi bi-arrow-right ms-1"></i>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
 
     <!-- FAQ -->
-
     <section class="faq-section section-padding">
-
         <div class="container">
-
             <div class="text-center mb-5 reveal">
-
-                <div class="section-label">Common Questions</div>
-
-                <h2 class="section-heading">
-                    Frequently Asked Questions
-                </h2>
-
+                <div class="section-label">Frequently Asked Questions</div>
+                <h2 class="section-heading">Before You Contact Us</h2>
+                <p class="section-description mx-auto" style="max-width:650px;">A few useful details about our consultancy and technical training enquiries.</p>
             </div>
-
 
             <div class="row justify-content-center">
-
                 <div class="col-lg-9 reveal">
-
-                    <div class="accordion" id="contactFAQ">
-
-
+                    <div class="accordion" id="contactFaq">
                         <div class="accordion-item">
-
-                            <h2 class="accordion-header">
-
-                                <button class="accordion-button"
-                                    type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#faqOne"
-                                    aria-expanded="true"
-                                    aria-controls="faqOne">
-
-                                    What types of engineering consultancy
-                                    services are available?
-
-                                </button>
-
-                            </h2>
-
-                            <div id="faqOne"
-                                class="accordion-collapse collapse show"
-                                data-bs-parent="#contactFAQ">
-
-                                <div class="accordion-body">
-
-                                    Consultancy areas include WPS/PQR
-                                    development and review, welder
-                                    qualification support, code interpretation,
-                                    welding engineering, and relevant
-                                    industrial technical assistance.
-
-                                </div>
-
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">What type of engineering consultancy support can I enquire about?</button>
+                            </h3>
+                            <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#contactFaq">
+                                <div class="accordion-body">You can enquire about welding documentation, WPS/PQR development and review, welder qualification support, applicable codes and standards, welding engineering, and inspection or NDT-related technical support.</div>
                             </div>
-
                         </div>
-
-
                         <div class="accordion-item">
-
-                            <h2 class="accordion-header">
-
-                                <button class="accordion-button collapsed"
-                                    type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#faqTwo"
-                                    aria-expanded="false"
-                                    aria-controls="faqTwo">
-
-                                    Do you provide technical training
-                                    programmes?
-
-                                </button>
-
-                            </h2>
-
-                            <div id="faqTwo"
-                                class="accordion-collapse collapse"
-                                data-bs-parent="#contactFAQ">
-
-                                <div class="accordion-body">
-
-                                    Yes. Training areas include welding
-                                    engineering, welding inspection,
-                                    NDT fundamentals, CSWIP 3.1 independent
-                                    preparatory coaching, and customised
-                                    industrial technical programmes.
-
-                                </div>
-
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">Do you provide online and on-site support?</button>
+                            </h3>
+                            <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#contactFaq">
+                                <div class="accordion-body">Online and on-site support may be available, subject to programme scope, location, project requirements, and mutual confirmation.</div>
                             </div>
-
                         </div>
-
-
                         <div class="accordion-item">
-
-                            <h2 class="accordion-header">
-
-                                <button class="accordion-button collapsed"
-                                    type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#faqThree"
-                                    aria-expanded="false"
-                                    aria-controls="faqThree">
-
-                                    Are online and on-site services available?
-
-                                </button>
-
-                            </h2>
-
-                            <div id="faqThree"
-                                class="accordion-collapse collapse"
-                                data-bs-parent="#contactFAQ">
-
-                                <div class="accordion-body">
-
-                                    Online and on-site support may be
-                                    available depending on the programme,
-                                    project requirements, and agreed scope
-                                    of work.
-
-                                </div>
-
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">Can I enquire about CSWIP 3.1 preparation?</button>
+                            </h3>
+                            <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#contactFaq">
+                                <div class="accordion-body">Yes. You can enquire about independent CSWIP 3.1 preparatory coaching and related welding inspection learning. This coaching does not replace official approved training or certification examinations.</div>
                             </div>
-
                         </div>
-
-
                         <div class="accordion-item">
-
-                            <h2 class="accordion-header">
-
-                                <button class="accordion-button collapsed"
-                                    type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#faqFour"
-                                    aria-expanded="false"
-                                    aria-controls="faqFour">
-
-                                    How can I request a consultation
-                                    or training programme?
-
-                                </button>
-
-                            </h2>
-
-                            <div id="faqFour"
-                                class="accordion-collapse collapse"
-                                data-bs-parent="#contactFAQ">
-
-                                <div class="accordion-body">
-
-                                    Complete the enquiry form on this page
-                                    and select your required service.
-                                    Include a brief description of your
-                                    requirements so that the enquiry
-                                    can be reviewed appropriately.
-
-                                </div>
-
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqFour" aria-expanded="false" aria-controls="faqFour">What information should I include in my enquiry?</button>
+                            </h3>
+                            <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#contactFaq">
+                                <div class="accordion-body">Mention the service you are interested in, a short description of your requirement, relevant standards or codes if known, and your preferred contact details. For training, include the subject and your current experience level.</div>
                             </div>
-
                         </div>
-
-
-                        <div class="accordion-item">
-
-                            <h2 class="accordion-header">
-
-                                <button class="accordion-button collapsed"
-                                    type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#faqFive"
-                                    aria-expanded="false"
-                                    aria-controls="faqFive">
-
-                                    Does CSWIP preparatory coaching
-                                    provide official certification?
-
-                                </button>
-
-                            </h2>
-
-                            <div id="faqFive"
-                                class="accordion-collapse collapse"
-                                data-bs-parent="#contactFAQ">
-
-                                <div class="accordion-body">
-
-                                    CSWIP preparatory coaching is independent
-                                    educational support. It does not replace
-                                    official approved training or certification
-                                    examinations.
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-
                     </div>
-
                 </div>
-
             </div>
-
         </div>
-
     </section>
-
 
     <!-- CTA -->
-
     <section class="cta-section text-center">
-
         <div class="container reveal">
-
-            <div class="section-label">Your Requirements Matter</div>
-
-            <h2>
-                Let's Find the Right Technical Solution.
-            </h2>
-
-            <p>
-                Share your requirements with AIM Opex Solutions
-                and take the next step towards professional
-                technical support and development.
-            </p>
-
-            <a href="#enquiryForm" class="btn btn-gold">
-
-                Send Your Enquiry
-
-                <i class="bi bi-arrow-right ms-2"></i>
-
-            </a>
-
+            <div class="section-label">AIM Opex Solutions</div>
+            <h2>Technical Clarity Starts With a Conversation.</h2>
+            <p>Tell us about your engineering, industrial, or professional learning requirements. We look forward to understanding how we can support you.</p>
+            <a href="mailto:info@aimopexsolutions.com" class="btn btn-gold">Email Us <i class="bi bi-arrow-up-right ms-2"></i></a>
         </div>
-
     </section>
 
-
     <!-- FOOTER -->
-
     <footer>
-
         <div class="container">
-
             <div class="row g-4">
-
                 <div class="col-lg-4 col-md-6">
-
                     <a href="index.html" class="brand-logo">
-
                         <div class="brand-mark">AIM</div>
-
-                        <div class="brand-name">
-                            AIM Opex Solutions
-                            <small>ENGINEERING & TECHNICAL SERVICES</small>
-                        </div>
-
+                        <div class="brand-name">AIM Opex Solutions<small>ENGINEERING & TECHNICAL SERVICES</small></div>
                     </a>
-
-                    <p class="footer-about">
-                        Engineering consultancy and industry-oriented
-                        technical education designed to support industrial
-                        excellence and professional development.
-                    </p>
-
+                    <p class="footer-about">Engineering consultancy and industry-oriented technical education designed to support industrial excellence and professional development.</p>
                 </div>
-
-
                 <div class="col-lg-2 col-md-6">
-
                     <h5 class="footer-heading">Quick Links</h5>
-
                     <ul class="footer-links">
-
                         <li><a href="index.html">Home</a></li>
-
                         <li><a href="about.html">About Us</a></li>
-
                         <li><a href="services.html">Services</a></li>
-
                         <li><a href="contact.html">Contact Us</a></li>
-
                     </ul>
-
                 </div>
-
-
                 <div class="col-lg-3 col-md-6">
-
                     <h5 class="footer-heading">Our Services</h5>
-
                     <ul class="footer-links">
-
-                        <li>
-                            <a href="services.html#consultancy">
-                                Engineering Consultancy
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="services.html#training">
-                                Technical Training
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="services.html">
-                                Welding Engineering
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="services.html">
-                                Inspection & NDT
-                            </a>
-                        </li>
-
+                        <li><a href="services.html#consultancy">Engineering Consultancy</a></li>
+                        <li><a href="services.html#training">Technical Training</a></li>
+                        <li><a href="services.html">Welding Engineering</a></li>
+                        <li><a href="services.html">Inspection & NDT</a></li>
                     </ul>
-
                 </div>
-
-
                 <div class="col-lg-3 col-md-6">
-
                     <h5 class="footer-heading">Contact</h5>
-
-                    <ul class="footer-links">
-
-                        <li>
-                            <a href="mailto:info@aimopexsolutions.com">
-                                <i class="bi bi-envelope me-2"></i>
-                                Email Us
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="https://wa.me/REPLACE_WITH_NUMBER"
-                                target="_blank" rel="noopener">
-                                <i class="bi bi-whatsapp me-2"></i>
-                                WhatsApp
-                            </a>
-                        </li>
-
-                    </ul>
-
+                    <div class="footer-contact">
+                        <p><i class="bi bi-envelope"></i><a href="mailto:info@aimopexsolutions.com" style="color:inherit;">info@aimopexsolutions.com</a></p>
+                        <p><i class="bi bi-chat-dots"></i>Consultancy & training enquiries</p>
+                        <a href="#contactFormSection" class="btn btn-gold mt-2">Send an Enquiry</a>
+                    </div>
                 </div>
-
             </div>
-
-
             <div class="footer-bottom">
-
-                <p>
-                    &copy; <span id="currentYear"></span>
-                    AIM Opex Solutions. All Rights Reserved.
-                </p>
-
-                <p>
-                    Engineering Knowledge | Industrial Support | Professional Learning
-                </p>
-
+                <p>&copy; <span id="currentYear"></span> AIM Opex Solutions. All Rights Reserved.</p>
+                <p>Engineering Knowledge | Industrial Support | Professional Learning</p>
             </div>
-
         </div>
-
     </footer>
 
-
-
-<!-- Floating WhatsApp Button -->
-
-<a href="https://wa.me/REPLACE_WITH_NUMBER?text=Hello%20AIM%20Opex%20Solutions%2C%20I%20would%20like%20to%20make%20an%20enquiry."
-   class="whatsapp-float"
-   target="_blank"
-   rel="noopener"
-   aria-label="Chat with AIM Opex Solutions on WhatsApp">
-
-    <span class="whatsapp-tooltip">Chat with us</span>
-
-    <i class="bi bi-whatsapp"></i>
-
-</a>
-
-
-
-    <!-- BACK TO TOP -->
-
-    <a href="#" class="back-to-top" id="backToTop"
-        aria-label="Back to top">
-
-        <i class="bi bi-arrow-up"></i>
-
+    <!-- FLOATING WHATSAPP: replace the number in href with country code + number, digits only -->
+    <a href="https://wa.me/REPLACE_WITH_NUMBER?text=Hello%20AIM%20Opex%20Solutions%2C%20I%20would%20like%20to%20make%20an%20enquiry."
+       class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with AIM Opex Solutions on WhatsApp">
+        <span class="wa-tooltip">Chat with us</span>
+        <i class="bi bi-whatsapp"></i>
     </a>
 
-
-    <!-- JAVASCRIPT -->
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
     <script>
-
         document.addEventListener("DOMContentLoaded", function () {
-
             // Footer year
+            document.getElementById("currentYear").textContent = new Date().getFullYear();
 
-            document.getElementById("currentYear").textContent =
-                new Date().getFullYear();
-
-
-            // Navbar scroll effect
-
+            // Navbar scroll style
             const navbar = document.querySelector(".navbar");
-
             function handleNavbar() {
-
-                if (window.scrollY > 50) {
-                    navbar.classList.add("scrolled");
-                } else {
-                    navbar.classList.remove("scrolled");
-                }
-
+                navbar.classList.toggle("scrolled", window.scrollY > 50);
             }
-
             window.addEventListener("scroll", handleNavbar);
-
             handleNavbar();
 
-
-            // Back to top
-
-            const backToTop = document.getElementById("backToTop");
-
-            window.addEventListener("scroll", function () {
-
-                if (window.scrollY > 400) {
-                    backToTop.classList.add("show");
-                } else {
-                    backToTop.classList.remove("show");
-                }
-
-            });
-
-            backToTop.addEventListener("click", function (e) {
-
-                e.preventDefault();
-
-                window.scrollTo({
-                    top: 0,
-                    behavior: "smooth"
-                });
-
-            });
-
-
-            // Mobile navbar close
-
+            // Mobile navbar closes after selecting a link
             document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
-
                 link.addEventListener("click", function () {
-
-                    const navbarCollapse =
-                        document.querySelector(".navbar-collapse");
-
-                    if (navbarCollapse.classList.contains("show")) {
-
-                        const bsCollapse =
-                            bootstrap.Collapse.getOrCreateInstance(navbarCollapse);
-
-                        bsCollapse.hide();
-
+                    const collapse = document.querySelector(".navbar-collapse");
+                    if (collapse.classList.contains("show")) {
+                        bootstrap.Collapse.getOrCreateInstance(collapse).hide();
                     }
-
                 });
-
             });
 
+            // Enquiry preselection from CTA links
+            const params = new URLSearchParams(window.location.search);
+            const category = document.getElementById("category");
+            if (params.get("enquiry") === "consultancy") {
+                category.value = "Engineering & Industrial Consultancy";
+            } else if (params.get("enquiry") === "training") {
+                category.value = "Technical Education & Training";
+            }
 
-            // Scroll reveal animation
+            // FormSubmit redirects back with ?submitted=true after successful submission
+            if (params.get("submitted") === "true") {
+                document.getElementById("successMessage").style.display = "block";
+                document.getElementById("contactFormSection").scrollIntoView({ behavior: "smooth" });
+            }
 
+            // Scroll reveal
             const revealElements = document.querySelectorAll(".reveal");
-
-            const revealObserver = new IntersectionObserver((entries) => {
-
-                entries.forEach(entry => {
-
-                    if (entry.isIntersecting) {
-
-                        entry.target.classList.add("active");
-
-                        revealObserver.unobserve(entry.target);
-
-                    }
-
-                });
-
-            }, {
-                threshold: 0.12
-            });
-
-            revealElements.forEach(element => {
-
-                revealObserver.observe(element);
-
-            });
-
-
-            // Auto-select enquiry category from URL
-
-            const enquiryType =
-                document.getElementById("enquiryType");
-
-            const urlParams =
-                new URLSearchParams(window.location.search);
-
-            const enquiryParam = urlParams.get("enquiry");
-
-            if (enquiryParam === "consultancy") {
-
-                enquiryType.value =
-                    "Engineering & Industrial Consultancy";
-
-            } else if (enquiryParam === "training") {
-
-                enquiryType.value =
-                    "Technical Education & Training";
-
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("active");
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12 });
+                revealElements.forEach(el => observer.observe(el));
+            } else {
+                revealElements.forEach(el => el.classList.add("active"));
             }
-
-
-            // Select enquiry from service cards
-
-            document.querySelectorAll(".select-enquiry").forEach(link => {
-
-                link.addEventListener("click", function () {
-
-                    enquiryType.value =
-                        this.getAttribute("data-type");
-
-                });
-
-            });
-
-
-            // Display success after FormSubmit redirect
-
-            if (urlParams.get("submitted") === "true") {
-
-                document.getElementById("successMessage").style.display =
-                    "block";
-
-                document.getElementById("enquiryForm").scrollIntoView({
-                    behavior: "smooth"
-                });
-
-            }
-
-
-            // Prevent duplicate submission clicks
-
-            const contactForm =
-                document.getElementById("contactForm");
-
-            const submitBtn =
-                document.getElementById("submitBtn");
-
-            contactForm.addEventListener("submit", function (event) {
-
-                if (!contactForm.checkValidity()) {
-
-                    event.preventDefault();
-
-                    contactForm.reportValidity();
-
-                    return;
-
-                }
-
-                submitBtn.disabled = true;
-
-                submitBtn.innerHTML =
-                    'Submitting... <i class="bi bi-hourglass-split ms-2"></i>';
-
-            });
-
         });
-
     </script>
-
 </body>
 </html>
