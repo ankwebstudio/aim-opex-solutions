@@ -7,19 +7,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>About AIM Opex Solutions | Engineering & Technical Training</title>
+    <title>About Us | AIM Opex Solutions – Engineering Consultancy</title>
 
     <meta name="description"
-        content="Learn about AIM Opex Solutions, providing engineering consultancy, welding engineering support, industrial technical services, and professional technical training.">
+        content="Discover AIM Opex Solutions, an engineering consultancy and professional training venture led by Anilkumar G. Specialising in welding engineering, industrial quality, NDT and operational excellence.">
 
     <meta name="keywords"
-        content="AIM Opex Solutions, engineering consultancy, welding engineering, industrial consultancy, technical training, CSWIP coaching, NDT, engineering services">
+        content="AIM Opex Solutions, Engineering Consultancy, Welding Engineering, Industrial Quality Management, NDT, Oil and Gas Consultancy, Anilkumar G">
 
     <meta name="author" content="AIM Opex Solutions">
+    <meta name="theme-color" content="#102b49">
 
-    <link rel="canonical" href="https://www.yourdomain.com/about.html">
+    <link rel="canonical" href="https://aimopex.com/about.html">
 
-    <meta name="theme-color" content="#0b1728">
+    <meta property="og:title" content="About AIM Opex Solutions">
+    <meta property="og:description"
+        content="Engineering expertise, practical solutions and sustainable excellence.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aimopex.com/about.html">
+
+    <link rel="icon" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
@@ -29,26 +43,27 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
         rel="stylesheet">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-
     <style>
 
+        /* =====================================
+           GLOBAL
+        ===================================== */
+
         :root {
-            --navy: #0b1728;
-            --navy-light: #13243a;
-            --blue: #24476b;
-            --steel: #6f849a;
-            --gold: #d5a64a;
-            --gold-light: #e8c46f;
+            --navy: #102b49;
+            --navy-light: #183b5d;
+            --steel: #5d7185;
+            --steel-light: #edf1f4;
+            --red: #e94349;
+            --red-light: #ff6267;
             --white: #ffffff;
-            --light: #f4f7fa;
-            --text: #475569;
-            --border: #e3e9ef;
+            --off-white: #f3f5f6;
+            --text: #253443;
+            --muted: #687887;
+            --border: #dfe5e9;
+
+            --heading-font: 'Manrope', sans-serif;
+            --body-font: 'Inter', sans-serif;
         }
 
         * {
@@ -57,255 +72,306 @@
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 95px;
+        }
+
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: var(--body-font);
             color: var(--text);
             background: var(--white);
             overflow-x: hidden;
-        }
-
-        h1, h2, h3, h4 {
-            font-family: 'Manrope', sans-serif;
-        }
-
-        html {
-            scroll-behavior: smooth;
         }
 
         a {
             text-decoration: none;
         }
 
-        /* ================= NAVBAR ================= */
-
-        .navbar {
-            background: rgba(11, 23, 40, 0.97);
-            padding: 17px 0;
-            transition: 0.3s;
+        img {
+            max-width: 100%;
         }
 
-        .navbar.scrolled {
-            padding: 11px 0;
-            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+        .container {
+            max-width: 1240px;
         }
 
-        .brand-logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
+        h1, h2, h3, h4, h5 {
+            font-family: var(--heading-font);
         }
-
-        .brand-mark {
-            width: 45px;
-            height: 45px;
-            border-radius: 8px;
-            background: var(--gold);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            color: var(--navy);
-            font-family: 'Manrope', sans-serif;
-            font-weight: 800;
-            font-size: 18px;
-        }
-
-        .brand-name {
-            color: white;
-            font-size: 16px;
-            font-weight: 800;
-            font-family: 'Manrope', sans-serif;
-            line-height: 1.2;
-        }
-
-        .brand-name small {
-            display: block;
-            color: #aab8c8;
-            font-size: 10px;
-            letter-spacing: 2px;
-            margin-top: 4px;
-            font-weight: 500;
-        }
-
-        .navbar-nav {
-            align-items: center;
-            gap: 6px;
-        }
-
-        .navbar .nav-link {
-            color: #cbd5e1;
-            font-size: 13px;
-            font-weight: 500;
-            padding: 10px 14px !important;
-            transition: 0.3s;
-        }
-
-        .navbar .nav-link:hover,
-        .navbar .nav-link.active {
-            color: var(--gold);
-        }
-
-        .nav-cta {
-            background: var(--gold);
-            color: var(--navy) !important;
-            padding: 11px 19px !important;
-            border-radius: 5px;
-            font-weight: 700 !important;
-            margin-left: 10px;
-        }
-
-        .nav-cta:hover {
-            background: var(--gold-light);
-            color: var(--navy) !important;
-        }
-
-        .navbar-toggler {
-            border: 1px solid #53657a;
-        }
-
-        .navbar-toggler:focus {
-            box-shadow: none;
-        }
-
-        .navbar-toggler-icon {
-            filter: invert(1);
-        }
-
-        /* ================= BUTTONS ================= */
-
-        .btn-gold {
-            background: var(--gold);
-            color: var(--navy);
-            border: 1px solid var(--gold);
-            padding: 14px 25px;
-            font-size: 13px;
-            font-weight: 700;
-            border-radius: 5px;
-            transition: 0.3s;
-        }
-
-        .btn-gold:hover {
-            background: var(--gold-light);
-            border-color: var(--gold-light);
-            color: var(--navy);
-            transform: translateY(-2px);
-        }
-
-        .btn-outline-light-custom {
-            color: white;
-            border: 1px solid rgba(255,255,255,0.4);
-            padding: 14px 25px;
-            font-size: 13px;
-            font-weight: 600;
-            border-radius: 5px;
-            transition: 0.3s;
-        }
-
-        .btn-outline-light-custom:hover {
-            background: white;
-            color: var(--navy);
-        }
-
-        /* ================= HERO ================= */
-
-        .about-hero {
-            min-height: 500px;
-            display: flex;
-            align-items: center;
-            position: relative;
-            background:
-                linear-gradient(90deg,
-                    rgba(8, 18, 32, 0.96) 0%,
-                    rgba(8, 18, 32, 0.84) 50%,
-                    rgba(8, 18, 32, 0.45) 100%),
-                url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=2000&q=85');
-
-            background-size: cover;
-            background-position: center;
-            padding: 120px 0 90px;
-        }
-
-        .hero-content {
-            max-width: 850px;
-        }
-
-        .eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--gold);
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            font-size: 11px;
-            font-weight: 700;
-            margin-bottom: 23px;
-        }
-
-        .eyebrow::before {
-            content: "";
-            width: 32px;
-            height: 2px;
-            background: var(--gold);
-        }
-
-        .about-hero h1 {
-            color: white;
-            font-size: clamp(36px, 5vw, 64px);
-            line-height: 1.14;
-            font-weight: 800;
-            margin-bottom: 24px;
-        }
-
-        .about-hero h1 span {
-            color: var(--gold);
-        }
-
-        .about-hero p {
-            color: #c5d0dd;
-            font-size: 16px;
-            line-height: 1.9;
-            max-width: 670px;
-            margin-bottom: 32px;
-        }
-
-        .hero-bottom-line {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            height: 4px;
-            width: 100%;
-            background: linear-gradient(90deg, var(--gold) 0%, transparent 75%);
-        }
-
-        /* ================= COMMON SECTION ================= */
 
         .section-padding {
             padding: 95px 0;
         }
 
-        .section-label {
-            color: var(--gold);
-            font-size: 11px;
-            letter-spacing: 2.5px;
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--steel);
+            font-size: 10px;
+            letter-spacing: 2px;
             font-weight: 800;
             text-transform: uppercase;
-            margin-bottom: 17px;
+            margin-bottom: 18px;
         }
 
-        .section-heading {
-            color: var(--navy);
-            font-size: clamp(28px, 3.5vw, 43px);
+        .section-tag::before {
+            content: "";
+            width: 27px;
+            height: 2px;
+            background: var(--red);
+        }
+
+        .section-title {
+            font-family: var(--heading-font);
+            font-size: clamp(29px, 3.5vw, 43px);
+            line-height: 1.22;
             font-weight: 800;
-            line-height: 1.25;
-            margin-bottom: 20px;
+            color: var(--navy);
+            letter-spacing: -1.2px;
+            margin-bottom: 22px;
         }
 
         .section-description {
-            font-size: 15px;
-            line-height: 1.9;
-            color: var(--text);
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.95;
         }
 
-        /* ================= ABOUT INTRO ================= */
+        /* =====================================
+           NAVBAR
+        ===================================== */
+
+        .main-navbar {
+            background: rgba(9, 28, 48, 0.97);
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(255,255,255,.1);
+            transition: .3s ease;
+            z-index: 1000;
+        }
+
+        .main-navbar.scrolled {
+            background: rgba(255,255,255,.97);
+            padding: 10px 0;
+            box-shadow: 0 8px 30px rgba(9,28,48,.12);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-symbol {
+            width: 46px;
+            height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+            font-family: var(--heading-font);
+            font-size: 17px;
+            font-weight: 800;
+            position: relative;
+        }
+
+        .brand-symbol::after {
+            content: "";
+            position: absolute;
+            width: 28px;
+            height: 3px;
+            background: var(--red);
+            bottom: 7px;
+            left: 7px;
+        }
+
+        .brand-name {
+            color: white;
+            font-family: var(--heading-font);
+            font-weight: 800;
+            font-size: 17px;
+            line-height: 1.2;
+        }
+
+        .brand-subtitle {
+            font-size: 9px;
+            letter-spacing: 1.5px;
+            color: #b6c5d3;
+            font-weight: 700;
+            margin-top: 4px;
+        }
+
+        .navbar-nav {
+            gap: 6px;
+        }
+
+        .navbar-nav .nav-link {
+            color: #d5dfe8;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 10px 14px !important;
+            transition: .3s;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--red-light);
+        }
+
+        .nav-cta {
+            background: var(--red);
+            color: white !important;
+            padding: 12px 21px !important;
+            border-radius: 30px;
+            font-size: 11px !important;
+            font-weight: 800 !important;
+            transition: .3s;
+        }
+
+        .nav-cta:hover {
+            background: white;
+            color: var(--navy) !important;
+        }
+
+        .main-navbar.scrolled .brand-name {
+            color: var(--navy);
+        }
+
+        .main-navbar.scrolled .brand-subtitle {
+            color: var(--steel);
+        }
+
+        .main-navbar.scrolled .brand-symbol {
+            background: var(--navy);
+            border-color: var(--navy);
+        }
+
+        .main-navbar.scrolled .navbar-nav .nav-link:not(.nav-cta) {
+            color: #405469;
+        }
+
+        .main-navbar.scrolled .navbar-nav .nav-link:hover,
+        .main-navbar.scrolled .navbar-nav .nav-link.active {
+            color: var(--red);
+        }
+
+        .navbar-toggler {
+            border: 1px solid rgba(255,255,255,.35);
+            padding: 7px 10px;
+        }
+
+        .navbar-toggler i {
+            color: white;
+        }
+
+        .main-navbar.scrolled .navbar-toggler {
+            border-color: var(--border);
+        }
+
+        .main-navbar.scrolled .navbar-toggler i {
+            color: var(--navy);
+        }
+
+        /* =====================================
+           ABOUT HERO
+        ===================================== */
+
+        .about-hero {
+            position: relative;
+            overflow: hidden;
+            min-height: 460px;
+            display: flex;
+            align-items: center;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(7,24,43,.96),
+                    rgba(7,24,43,.83) 55%,
+                    rgba(7,24,43,.53)
+                ),
+                url('https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=2000&q=85');
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .about-hero::after {
+            content: "AIM";
+            position: absolute;
+            right: -20px;
+            bottom: -55px;
+            color: rgba(233,67,73,.13);
+            font-family: var(--heading-font);
+            font-size: clamp(180px, 28vw, 400px);
+            font-weight: 800;
+            letter-spacing: -25px;
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 145px 0 85px;
+        }
+
+        .hero-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #ff8589;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+        }
+
+        .hero-label::before {
+            content: "";
+            width: 30px;
+            height: 2px;
+            background: var(--red);
+        }
+
+        .about-hero h1 {
+            font-family: var(--heading-font);
+            font-size: clamp(38px, 5vw, 65px);
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -2px;
+            color: white;
+            max-width: 850px;
+            margin: 25px 0;
+        }
+
+        .about-hero h1 span {
+            color: var(--red-light);
+        }
+
+        .about-hero p {
+            color: #c5d1dc;
+            font-size: 14px;
+            line-height: 1.9;
+            max-width: 650px;
+        }
+
+        .breadcrumb-custom {
+            color: #aebdcb;
+            font-size: 11px;
+            margin-top: 28px;
+        }
+
+        .breadcrumb-custom a {
+            color: var(--red-light);
+        }
+
+        /* =====================================
+           INTRODUCTION
+        ===================================== */
 
         .intro-section {
             background: white;
@@ -313,311 +379,576 @@
 
         .intro-image-wrap {
             position: relative;
-            padding: 0 20px 20px 0;
+            padding: 0 22px 22px 0;
+        }
+
+        .intro-image-wrap::before {
+            content: "";
+            position: absolute;
+            width: 65%;
+            height: 65%;
+            left: -10px;
+            bottom: 0;
+            border: 2px solid var(--red);
+            z-index: 0;
         }
 
         .intro-image {
+            position: relative;
+            z-index: 1;
             width: 100%;
-            height: 450px;
+            height: 430px;
             object-fit: cover;
-            border-radius: 8px;
-        }
-
-        .image-accent {
-            position: absolute;
-            bottom: 0;
-            right: 0;
-            width: 58%;
-            height: 50%;
-            border: 5px solid var(--gold);
-            border-radius: 8px;
-            z-index: -1;
+            border-radius: 3px;
         }
 
         .intro-highlight {
+            position: absolute;
+            z-index: 2;
+            right: 0;
+            bottom: 0;
             background: var(--navy);
+            padding: 23px 28px;
+            border-left: 4px solid var(--red);
             color: white;
-            padding: 27px 30px;
-            border-radius: 8px;
-            margin-top: 30px;
+            max-width: 250px;
         }
 
-        .intro-highlight h4 {
-            color: var(--gold);
-            font-size: 17px;
+        .intro-highlight h3 {
+            color: var(--red-light);
+            font-size: 27px;
             font-weight: 800;
-            margin-bottom: 10px;
+            margin-bottom: 5px;
         }
 
         .intro-highlight p {
-            color: #c5d0dd;
-            font-size: 13px;
-            line-height: 1.8;
+            font-size: 10px;
+            line-height: 1.7;
+            color: #c5d1dc;
             margin: 0;
         }
 
-        /* ================= EXPERTISE ================= */
+        .intro-text {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 2;
+            margin-bottom: 17px;
+        }
+
+        /* =====================================
+           EXPERTISE
+        ===================================== */
 
         .expertise-section {
-            background: var(--light);
+            background: var(--off-white);
         }
 
         .expertise-card {
             background: white;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 30px;
             height: 100%;
-            transition: 0.35s;
+            padding: 32px 27px;
+            border: 1px solid var(--border);
+            border-top: 3px solid transparent;
+            transition: .35s;
         }
 
         .expertise-card:hover {
             transform: translateY(-7px);
-            border-color: var(--gold);
-            box-shadow: 0 18px 40px rgba(11, 23, 40, 0.07);
+            border-top-color: var(--red);
+            box-shadow: 0 18px 35px rgba(16,43,73,.08);
         }
 
         .expertise-icon {
-            width: 55px;
-            height: 55px;
-            background: #eef3f8;
-            color: var(--blue);
-            border-radius: 7px;
+            width: 52px;
+            height: 52px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 23px;
-            margin-bottom: 22px;
-            transition: 0.3s;
+            background: var(--steel-light);
+            color: var(--navy);
+            font-size: 24px;
+            margin-bottom: 25px;
+            transition: .3s;
         }
 
         .expertise-card:hover .expertise-icon {
-            background: var(--navy);
-            color: var(--gold);
+            background: var(--red);
+            color: white;
         }
 
         .expertise-card h4 {
             color: var(--navy);
-            font-size: 18px;
+            font-size: 17px;
             font-weight: 800;
             margin-bottom: 13px;
         }
 
         .expertise-card p {
-            font-size: 13px;
-            line-height: 1.85;
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.9;
             margin: 0;
         }
 
-        /* ================= MISSION VISION ================= */
+        /* =====================================
+           FOUNDER
+        ===================================== */
 
-        .mission-section {
+        .founder-section {
             background: var(--navy);
             position: relative;
             overflow: hidden;
         }
 
-        .mission-section::before {
+        .founder-section::after {
             content: "";
             position: absolute;
             width: 400px;
             height: 400px;
-            border: 1px solid rgba(213, 166, 74, 0.1);
+            border: 1px solid rgba(255,255,255,.06);
             border-radius: 50%;
+            right: -150px;
             top: -160px;
-            right: -100px;
+            pointer-events: none;
         }
 
-        .mission-section::after {
-            content: "";
-            position: absolute;
-            width: 270px;
-            height: 270px;
-            border: 1px solid rgba(213, 166, 74, 0.08);
-            border-radius: 50%;
-            top: -95px;
-            right: -35px;
+        .founder-section .section-tag {
+            color: #b5c5d4;
         }
 
-        .mission-section .section-heading {
+        .founder-section .section-title {
             color: white;
         }
 
-        .mission-section .section-description {
-            color: #b9c7d6;
+        .founder-section .section-description {
+            color: #bdcbd7;
         }
 
-        .mission-card {
-            padding: 35px;
-            border: 1px solid rgba(255,255,255,0.1);
-            background: rgba(255,255,255,0.04);
-            border-radius: 8px;
-            height: 100%;
-            transition: 0.3s;
+        .founder-image {
+            min-height: 430px;
+            background: #183b5d;
+            border: 1px solid rgba(255,255,255,.12);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
         }
 
-        .mission-card:hover {
-            border-color: rgba(213, 166, 74, 0.6);
-            background: rgba(255,255,255,0.07);
-            transform: translateY(-5px);
+        .founder-image img {
+            width: 100%;
+            height: 430px;
+            object-fit: cover;
         }
 
-        .mission-card i {
+        .founder-placeholder {
+            text-align: center;
+            color: #b7c6d4;
+            padding: 30px;
+        }
+
+        .founder-placeholder i {
+            font-size: 65px;
+            color: var(--red-light);
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .founder-name {
+            color: var(--red-light);
             font-size: 28px;
-            color: var(--gold);
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        .founder-role {
+            color: #c2cfda;
+            font-size: 10px;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+
+        .founder-quote {
+            border-left: 3px solid var(--red);
+            padding: 18px 22px;
+            background: rgba(255,255,255,.045);
+            margin-top: 25px;
+            color: #d3dde6;
+            font-size: 13px;
+            font-style: italic;
+            line-height: 1.9;
+        }
+
+        /* =====================================
+           QUALIFICATIONS & EXPERIENCE
+        ===================================== */
+
+        .qualification-section {
+            background: var(--off-white);
+        }
+
+        .qualification-box {
+            background: white;
+            height: 100%;
+            padding: 35px;
+            border: 1px solid var(--border);
+            border-top: 3px solid var(--red);
+            box-shadow: 0 8px 25px rgba(16,43,73,.035);
+            transition: .3s;
+        }
+
+        .qualification-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 32px rgba(16,43,73,.08);
+        }
+
+        .qualification-box h3 {
+            color: var(--navy);
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .qualification-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .qualification-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 13px;
+            padding: 14px 0;
+            border-bottom: 1px solid #e9edf0;
+            color: var(--text);
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .qualification-list li:last-child {
+            border-bottom: none;
+        }
+
+        .qualification-list i {
+            color: var(--red);
+            font-size: 17px;
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+
+        .qualification-list strong {
+            color: var(--navy);
+            font-weight: 800;
+        }
+
+        .experience-box {
+            height: 100%;
+            padding: 38px;
+            color: white;
+            background: var(--navy);
+            border-left: 4px solid var(--red);
+            position: relative;
+            overflow: hidden;
+            transition: .3s;
+        }
+
+        .experience-box:hover {
+            background: var(--navy-light);
+        }
+
+        .experience-box h3 {
+            color: white;
+            font-size: 23px;
+            font-weight: 800;
+            margin-bottom: 23px;
+        }
+
+        .experience-box p {
+            color: #c3d0dc;
+            font-size: 12px;
+            line-height: 1.95;
+        }
+
+        .industry-tag {
+            display: inline-block;
+            padding: 9px 13px;
+            border: 1px solid rgba(255,255,255,.19);
+            background: rgba(255,255,255,.045);
+            margin: 5px 3px 5px 0;
+            font-size: 10px;
+            font-weight: 600;
+            color: #e2eaf1;
+            transition: .3s;
+        }
+
+        .industry-tag:hover {
+            background: var(--red);
+            border-color: var(--red);
+            color: white;
+        }
+
+        .experience-box hr {
+            border-color: rgba(255,255,255,.2);
+            opacity: 1;
+        }
+
+        /* =====================================
+           GLOBAL OUTLOOK
+        ===================================== */
+
+        .global-section {
+            background: white;
+        }
+
+        .global-card {
+            background: var(--off-white);
+            padding: 27px 22px;
+            height: 100%;
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--red);
+            transition: .3s;
+        }
+
+        .global-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(16,43,73,.07);
+        }
+
+        .global-card i {
+            color: var(--navy);
+            font-size: 29px;
+            display: block;
+            margin-bottom: 18px;
+        }
+
+        .global-card h4 {
+            color: var(--navy);
+            font-size: 15px;
+            font-weight: 800;
+            margin-bottom: 11px;
+        }
+
+        .global-card p {
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.85;
+            margin: 0;
+        }
+
+        /* =====================================
+           VISION & MISSION
+        ===================================== */
+
+        .vision-section {
+            background: var(--off-white);
+        }
+
+        .vision-card {
+            height: 100%;
+            padding: 38px;
+            background: white;
+            border: 1px solid var(--border);
+            border-top: 3px solid var(--red);
+            transition: .3s;
+        }
+
+        .vision-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(16,43,73,.07);
+        }
+
+        .vision-card > i {
+            color: var(--red);
+            font-size: 32px;
             margin-bottom: 22px;
             display: block;
         }
 
-        .mission-card h3 {
-            color: white;
-            font-size: 21px;
+        .vision-card h3 {
+            color: var(--navy);
+            font-size: 22px;
             font-weight: 800;
-            margin-bottom: 16px;
+            margin-bottom: 18px;
         }
 
-        .mission-card p {
-            color: #b9c7d6;
-            font-size: 14px;
+        .vision-card p,
+        .vision-card ul {
+            color: var(--muted);
+            font-size: 12px;
             line-height: 1.9;
+        }
+
+        .vision-card ul {
+            padding-left: 19px;
             margin-bottom: 0;
         }
 
-        /* ================= VALUES ================= */
+        .vision-card li {
+            padding: 6px 0;
+        }
+
+        /* =====================================
+           CORE VALUES
+        ===================================== */
 
         .values-section {
             background: white;
         }
 
-        .value-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 17px;
-            padding: 23px 0;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .value-number {
-            min-width: 42px;
-            height: 42px;
-            border: 1px solid var(--gold);
-            border-radius: 5px;
-            color: var(--gold);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-family: 'Manrope', sans-serif;
-            font-weight: 800;
-            font-size: 14px;
-        }
-
-        .value-item h4 {
-            font-size: 16px;
-            color: var(--navy);
-            font-weight: 800;
-            margin-bottom: 8px;
-        }
-
-        .value-item p {
-            font-size: 13px;
-            line-height: 1.8;
-            margin-bottom: 0;
-        }
-
-        .values-image {
-            width: 100%;
-            height: 510px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-
-        /* ================= INDUSTRIES ================= */
-
-        .industries-section {
-            background: var(--light);
-        }
-
-        .industry-box {
-            background: white;
-            border: 1px solid var(--border);
-            border-radius: 6px;
-            padding: 23px 18px;
-            text-align: center;
-            transition: 0.3s;
+        .value-card {
             height: 100%;
+            padding: 27px 24px;
+            border: 1px solid var(--border);
+            background: white;
+            transition: .3s;
         }
 
-        .industry-box:hover {
-            background: var(--navy);
-            border-color: var(--navy);
-            transform: translateY(-4px);
+        .value-card:hover {
+            border-color: var(--red);
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(16,43,73,.06);
         }
 
-        .industry-box i {
-            color: var(--gold);
-            font-size: 25px;
+        .value-card i {
+            color: var(--red);
+            font-size: 27px;
+            margin-bottom: 18px;
             display: block;
-            margin-bottom: 13px;
         }
 
-        .industry-box h5 {
+        .value-card h4 {
             color: var(--navy);
-            font-size: 13px;
+            font-size: 15px;
             font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .value-card p {
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.9;
             margin: 0;
-            transition: 0.3s;
         }
 
-        .industry-box:hover h5 {
-            color: white;
-        }
+        /* =====================================
+           COMMITMENT
+        ===================================== */
 
-        /* ================= CTA ================= */
-
-        .cta-section {
+        .commitment-section {
             background:
-                linear-gradient(110deg, rgba(11, 23, 40, 0.97), rgba(19, 36, 58, 0.93)),
-                url('https://images.unsplash.com/photo-1567789884555-7d4c2c0e4d9f?auto=format&fit=crop&w=1600&q=80');
+                linear-gradient(110deg, rgba(8,27,47,.98), rgba(16,43,73,.95)),
+                url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1800&q=85');
+
             background-size: cover;
             background-position: center;
-            padding: 80px 0;
+            text-align: center;
+            padding: 90px 0;
         }
 
-        .cta-section h2 {
+        .commitment-section .section-tag {
+            color: #bdcbd7;
+        }
+
+        .commitment-section .section-tag::before {
+            background: var(--red);
+        }
+
+        .commitment-section .section-title {
             color: white;
-            font-size: clamp(28px, 3vw, 40px);
-            font-weight: 800;
-            margin-bottom: 20px;
+            max-width: 800px;
+            margin: 0 auto 22px;
         }
 
-        .cta-section p {
-            color: #c5d0dd;
-            font-size: 15px;
-            line-height: 1.9;
-            max-width: 700px;
-            margin: 0 auto 30px;
-        }
-
-        /* ================= FOOTER ================= */
-
-        footer {
-            background: #07111f;
-            padding: 65px 0 25px;
-        }
-
-        .footer-about {
-            color: #9eafc1;
+        .commitment-section p {
+            max-width: 800px;
+            margin: auto;
+            color: #c3d0dc;
             font-size: 13px;
+            line-height: 2;
+        }
+
+        .commitment-tagline {
+            color: #ff777b !important;
+            font-family: var(--heading-font);
+            font-size: 17px !important;
+            font-weight: 800;
+            margin-top: 25px !important;
+        }
+
+        /* =====================================
+           CTA
+        ===================================== */
+
+        .cta-section {
+            background: var(--off-white);
+            padding: 70px 0;
+        }
+
+        .cta-title {
+            color: var(--navy);
+            font-family: var(--heading-font);
+            font-size: clamp(24px, 3vw, 34px);
+            font-weight: 800;
+            line-height: 1.3;
+        }
+
+        .cta-description {
+            color: var(--muted);
+            font-size: 12px;
             line-height: 1.9;
-            margin-top: 22px;
-            max-width: 340px;
+        }
+
+        .primary-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--red);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 30px;
+            font-size: 11px;
+            font-weight: 800;
+            transition: .3s;
+        }
+
+        .primary-btn:hover {
+            background: var(--navy);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .main-footer {
+            background: #0b1b2b;
+            padding: 65px 0 0;
+            color: white;
+        }
+
+        .footer-brand .brand-name {
+            color: white;
+        }
+
+        .footer-brand .brand-subtitle {
+            color: #9db0c2;
+        }
+
+        .footer-description {
+            color: #9eb0c1;
+            font-size: 11px;
+            line-height: 1.9;
+            margin: 22px 0;
+            max-width: 350px;
         }
 
         .footer-heading {
             color: white;
-            font-size: 15px;
+            font-size: 14px;
             font-weight: 800;
-            margin-bottom: 22px;
+            margin-bottom: 23px;
         }
 
         .footer-links {
@@ -627,84 +958,105 @@
         }
 
         .footer-links li {
-            margin-bottom: 13px;
+            margin-bottom: 14px;
         }
 
         .footer-links a {
-            color: #9eafc1;
-            font-size: 13px;
-            transition: 0.3s;
+            color: #9eb0c1;
+            font-size: 11px;
+            transition: .3s;
         }
 
         .footer-links a:hover {
-            color: var(--gold);
+            color: var(--red-light);
             padding-left: 4px;
         }
 
-        .footer-contact {
-            color: #9eafc1;
-            font-size: 13px;
-            line-height: 2;
+        .footer-contact-item {
+            display: flex;
+            gap: 12px;
+            color: #9eb0c1;
+            font-size: 11px;
+            margin-bottom: 16px;
+            line-height: 1.7;
         }
 
-        .footer-contact i {
-            color: var(--gold);
-            margin-right: 9px;
+        .footer-contact-item i {
+            color: var(--red-light);
+            font-size: 15px;
         }
 
         .footer-bottom {
-            border-top: 1px solid rgba(255,255,255,0.09);
-            margin-top: 45px;
-            padding-top: 22px;
-            display: flex;
-            justify-content: space-between;
-            gap: 15px;
-            flex-wrap: wrap;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255,255,255,.09);
+            padding: 20px 0;
         }
 
         .footer-bottom p {
-            color: #75869a;
-            font-size: 11px;
+            color: #8297aa;
+            font-size: 10px;
             margin: 0;
         }
 
-        /* ================= BACK TO TOP ================= */
+        .footer-bottom-links {
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+        }
+
+        .footer-bottom-links a {
+            color: #8297aa;
+            font-size: 10px;
+        }
+
+        .footer-bottom-links a:hover {
+            color: var(--red-light);
+        }
+
+        /* =====================================
+           BACK TO TOP
+        ===================================== */
 
         .back-to-top {
             position: fixed;
-            right: 22px;
-            bottom: 22px;
-            width: 45px;
-            height: 45px;
-            background: var(--gold);
-            color: var(--navy);
-            border-radius: 5px;
+            bottom: 25px;
+            right: 25px;
+            width: 43px;
+            height: 43px;
+            background: var(--red);
+            color: white;
+            border-radius: 50%;
             display: flex;
-            justify-content: center;
             align-items: center;
-            font-size: 18px;
+            justify-content: center;
+            font-size: 17px;
             z-index: 999;
             opacity: 0;
             visibility: hidden;
-            transition: 0.3s;
+            transform: translateY(15px);
+            transition: .3s;
+            box-shadow: 0 5px 20px rgba(0,0,0,.12);
         }
 
         .back-to-top.show {
             opacity: 1;
             visibility: visible;
+            transform: translateY(0);
         }
 
         .back-to-top:hover {
-            background: white;
-            color: var(--navy);
+            background: var(--navy);
+            color: white;
         }
 
-        /* ================= ANIMATIONS ================= */
+        /* =====================================
+           REVEAL ANIMATION
+        ===================================== */
 
         .reveal {
             opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.8s ease, transform 0.8s ease;
+            transform: translateY(25px);
+            transition: opacity .7s ease, transform .7s ease;
         }
 
         .reveal.active {
@@ -712,108 +1064,180 @@
             transform: translateY(0);
         }
 
-        .delay-1 {
-            transition-delay: 0.15s;
+        .reveal-delay-1 {
+            transition-delay: .12s;
         }
 
-        .delay-2 {
-            transition-delay: 0.3s;
+        .reveal-delay-2 {
+            transition-delay: .24s;
         }
 
-        .delay-3 {
-            transition-delay: 0.45s;
-        }
+        /* =====================================
+           RESPONSIVE
+        ===================================== */
 
-        /* ================= RESPONSIVE ================= */
+        @media(max-width:991px) {
 
-        @media (max-width: 991px) {
+            .main-navbar .navbar-collapse {
+                background: var(--navy);
+                padding: 18px 20px;
+                margin-top: 12px;
+                border: 1px solid rgba(255,255,255,.12);
+            }
 
-            .navbar-nav {
-                align-items: flex-start;
-                padding-top: 18px;
+            .main-navbar.scrolled .navbar-collapse {
+                background: white;
+            }
+
+            .main-navbar.scrolled .navbar-nav .nav-link:not(.nav-cta) {
+                color: #405469;
+            }
+
+            .main-navbar .navbar-nav .nav-link {
+                padding: 11px 10px !important;
             }
 
             .nav-cta {
-                margin-left: 0;
-                margin-top: 10px;
-            }
-
-            .about-hero {
-                min-height: 450px;
+                display: inline-flex !important;
+                margin-top: 8px;
+                width: fit-content;
             }
 
             .section-padding {
                 padding: 75px 0;
             }
 
-            .intro-image {
-                height: 380px;
+            .founder-image,
+            .founder-image img {
+                min-height: 350px;
+                height: 350px;
             }
 
-            .values-image {
-                height: 420px;
-            }
         }
 
-        @media (max-width: 767px) {
+        @media(max-width:767px) {
+
+            .main-navbar {
+                padding: 12px 0;
+            }
+
+            .brand-symbol {
+                width: 42px;
+                height: 42px;
+                font-size: 15px;
+            }
+
+            .brand-name {
+                font-size: 15px;
+            }
+
+            .brand-subtitle {
+                font-size: 8px;
+                letter-spacing: 1px;
+            }
 
             .about-hero {
-                padding: 115px 0 75px;
-                min-height: 430px;
-                background-position: 60% center;
+                min-height: auto;
+            }
+
+            .hero-content {
+                padding: 120px 0 65px;
             }
 
             .about-hero h1 {
-                font-size: 38px;
+                font-size: 39px;
+                letter-spacing: -1.4px;
             }
 
             .about-hero p {
-                font-size: 14px;
+                font-size: 12px;
+            }
+
+            .about-hero::after {
+                font-size: 180px;
+                right: -35px;
+                bottom: -15px;
+                letter-spacing: -12px;
             }
 
             .section-padding {
                 padding: 65px 0;
             }
 
-            .section-heading {
-                font-size: 31px;
+            .section-title {
+                font-size: 30px;
             }
 
             .intro-image {
-                height: 300px;
-            }
-
-            .intro-highlight {
-                padding: 23px;
-            }
-
-            .mission-card {
-                padding: 27px;
-            }
-
-            .values-image {
                 height: 320px;
             }
 
-            .cta-section {
+            .intro-image-wrap {
+                margin-bottom: 25px;
+            }
+
+            .intro-highlight {
+                padding: 18px 20px;
+            }
+
+            .qualification-box,
+            .experience-box,
+            .vision-card {
+                padding: 25px;
+            }
+
+            .global-card {
+                padding: 22px 17px;
+            }
+
+            .commitment-section {
                 padding: 65px 0;
             }
 
-            .footer-bottom {
-                flex-direction: column;
-                text-align: center;
+            .cta-section {
+                padding: 55px 0;
+            }
+
+            .cta-title {
+                font-size: 26px;
+            }
+
+            .main-footer {
+                padding-top: 50px;
+            }
+
+            .footer-bottom-links {
+                justify-content: flex-start;
+                flex-wrap: wrap;
+                margin-top: 15px;
+                gap: 14px;
+            }
+
+            .back-to-top {
+                bottom: 18px;
+                right: 18px;
+                width: 40px;
+                height: 40px;
             }
 
         }
 
-        @media (prefers-reduced-motion: reduce) {
+        @media(prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
 
             *,
             *::before,
             *::after {
-                scroll-behavior: auto !important;
-                animation-duration: 0.01ms !important;
-                transition-duration: 0.01ms !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
             }
 
         }
@@ -824,936 +1248,1134 @@
 
 <body>
 
-    <!-- ================= NAVBAR ================= -->
+<!-- NAVBAR -->
 
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<nav class="navbar navbar-expand-lg fixed-top main-navbar" id="mainNavbar">
 
-        <div class="container">
+    <div class="container">
 
-            <a class="navbar-brand brand-logo" href="index.html">
+        <a class="navbar-brand brand" href="index.html">
 
-                <div class="brand-mark">AIM</div>
+            <div class="brand-symbol">AIM</div>
 
-                <div class="brand-name">
-                    AIM Opex Solutions
-                    <small>ENGINEERING & TECHNICAL SERVICES</small>
+            <div>
+                <div class="brand-name">AIM Opex Solutions</div>
+                <div class="brand-subtitle">
+                    ENGINEERING · CONSULTANCY · TRAINING
+                </div>
+            </div>
+
+        </a>
+
+        <button class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <i class="bi bi-list fs-4"></i>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+
+                <li class="nav-item ms-lg-2">
+                    <a class="nav-link nav-cta" href="contact.html">
+                        Request a Consultation
+                        <i class="bi bi-arrow-up-right ms-1"></i>
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="about-hero">
+
+    <div class="container">
+
+        <div class="hero-content reveal">
+
+            <span class="hero-label">Who We Are</span>
+
+            <h1>
+                Engineering Expertise.<br>
+                Practical Solutions.<br>
+                <span>Sustainable Excellence.</span>
+            </h1>
+
+            <p>
+                Building better industrial systems through engineering
+                knowledge, practical experience and professional excellence.
+            </p>
+
+            <div class="breadcrumb-custom">
+                <a href="index.html">Home</a>
+                <span class="mx-2">/</span>
+                About Us
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="section-padding intro-section">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6 reveal">
+
+                <div class="intro-image-wrap">
+
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=85"
+                        class="intro-image"
+                        alt="Industrial engineering and consultancy"
+                        loading="lazy">
+
+                    <div class="intro-highlight">
+
+                        <h3>Technical Expertise</h3>
+
+                        <p>
+                            ENGINEERING & INDUSTRIAL PROFESSIONAL DEVELOPMENT
+                        </p>
+
+                    </div>
+
                 </div>
 
-            </a>
+            </div>
 
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#mainNavbar"
-                aria-controls="mainNavbar" aria-expanded="false"
-                aria-label="Toggle navigation">
+            <div class="col-lg-6 reveal reveal-delay-1">
 
-                <span class="navbar-toggler-icon"></span>
+                <span class="section-tag">About AIM Opex Solutions</span>
 
-            </button>
+                <h2 class="section-title">
+                    Engineering Knowledge That Delivers Real Results
+                </h2>
 
-            <div class="collapse navbar-collapse" id="mainNavbar">
+                <p class="section-description mb-3">
+                    AIM Opex Solutions is an engineering consultancy
+                    and professional training venture focused on
+                    delivering practical, cost-effective and
+                    technically sound solutions to industries
+                    and engineering professionals.
+                </p>
 
-                <ul class="navbar-nav ms-auto">
+                <p class="section-description mb-3">
+                    Our core areas of expertise include welding
+                    engineering, industrial quality management,
+                    non-destructive testing and operational excellence.
+                </p>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
+                <p class="section-description">
+                    We aim to bridge the gap between engineering
+                    standards and practical industrial implementation,
+                    helping organisations improve quality, productivity,
+                    compliance and operational performance.
+                </p>
 
-                    <li class="nav-item">
-                        <a class="nav-link active" href="about.html">About Us</a>
-                    </li>
+            </div>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
+        </div>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact Us</a>
-                    </li>
+    </div>
 
-                    <li class="nav-item">
-                        <a class="nav-link nav-cta" href="contact.html">
-                            Let's Talk <i class="bi bi-arrow-right ms-1"></i>
-                        </a>
-                    </li>
+</section>
 
+
+<!-- EXPERTISE -->
+
+<section class="section-padding expertise-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+
+            <span class="section-tag">Our Expertise</span>
+
+            <h2 class="section-title">
+                Specialised Engineering Capabilities
+            </h2>
+
+            <p class="section-description mx-auto" style="max-width:650px;">
+                Combining technical knowledge and industrial
+                experience to support better engineering outcomes.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3 reveal">
+
+                <div class="expertise-card">
+
+                    <div class="expertise-icon">
+                        <i class="bi bi-fire"></i>
+                    </div>
+
+                    <h4>Welding Engineering</h4>
+
+                    <p>
+                        Engineering support for welding procedures,
+                        documentation, qualification and technical
+                        compliance.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-3 reveal reveal-delay-1">
+
+                <div class="expertise-card">
+
+                    <div class="expertise-icon">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+
+                    <h4>Quality Management</h4>
+
+                    <p>
+                        Practical quality management solutions
+                        to strengthen industrial processes,
+                        systems and compliance.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-3 reveal reveal-delay-2">
+
+                <div class="expertise-card">
+
+                    <div class="expertise-icon">
+                        <i class="bi bi-search"></i>
+                    </div>
+
+                    <h4>Non-Destructive Testing</h4>
+
+                    <p>
+                        Technical knowledge and assessment
+                        support for inspection and NDT-related
+                        quality requirements.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-3 reveal">
+
+                <div class="expertise-card">
+
+                    <div class="expertise-icon">
+                        <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+
+                    <h4>Operational Excellence</h4>
+
+                    <p>
+                        Process improvement and performance
+                        enhancement through structured
+                        engineering and management practices.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOUNDER -->
+
+<section class="section-padding founder-section">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-5 reveal">
+
+                <div class="founder-image">
+
+                    <img src="images/founder.jpg"
+                        alt="Anilkumar G - Founder of AIM Opex Solutions"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+
+                    <div class="founder-placeholder" style="display:none;">
+
+                        <i class="bi bi-person-circle"></i>
+
+                        <p>Founder Profile</p>
+
+                        <small>Replace with actual founder photograph</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-7 reveal reveal-delay-1">
+
+                <span class="section-tag">Leadership</span>
+
+                <h2 class="section-title">Meet Our Founder</h2>
+
+                <h3 class="founder-name">Anilkumar G.</h3>
+
+                <p class="founder-role">
+                    Founder | Engineering & Quality Professional
+                </p>
+
+                <p class="section-description mb-3">
+                    AIM Opex Solutions is founded by Anilkumar G.,
+                    popularly known as AKG among his friends and
+                    professional circles.
+                </p>
+
+                <p class="section-description mb-3">
+                    With close to two decades of professional
+                    experience, AKG brings together technical
+                    expertise, international industrial exposure
+                    and business management knowledge.
+                </p>
+
+                <p class="section-description mb-3">
+                    His career spans multinational manufacturing
+                    organisations, international EPC projects,
+                    heavy fabrication, welding engineering
+                    and quality leadership.
+                </p>
+
+                <p class="section-description">
+                    His professional journey includes international
+                    exposure across the Middle East, Asia and the
+                    United States of America, providing him with
+                    a broad understanding of global engineering
+                    practices, industrial standards and diverse
+                    organisational cultures.
+                </p>
+
+                <div class="founder-quote">
+                    Engineering expertise combined with practical
+                    experience and management insight creates
+                    solutions that work in the real industrial world.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUALIFICATIONS & INDUSTRY EXPERIENCE -->
+
+<section class="section-padding qualification-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+
+            <span class="section-tag">Professional Background</span>
+
+            <h2 class="section-title">
+                Qualifications & Industry Experience
+            </h2>
+
+            <p class="section-description mx-auto" style="max-width:650px;">
+                A strong foundation of academic qualifications,
+                professional certifications and multidisciplinary
+                industrial experience.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-6 reveal">
+
+                <div class="qualification-box">
+
+                    <h3 class="mb-4">
+                        Professional Qualifications
+                    </h3>
+
+                    <ul class="qualification-list">
+
+                        <li>
+                            <i class="bi bi-mortarboard-fill" style="color:#f2bf27;"></i>
+                            <span>
+                                <strong>MBA</strong> – IIM Tiruchirappalli, India
+                            </span>
+                        </li>
+
+                        <li>
+                            <i class="bi bi-mortarboard-fill"style="color:#f2bf27;"></i>
+                            <span>
+                                <strong>M.Tech in Welding Engineering</strong>
+                                – NIT Tiruchirappalli, India
+                            </span>
+                        </li>
+
+                        <li>
+                            <i class="bi bi-mortarboard-fill"style="color:#f2bf27;"></i>
+                            <span>
+                                <strong>B.Tech in Mechanical Engineering</strong>
+                                – University of Calicut, India
+                            </span>
+                        </li>
+
+                        <li>
+                            <i class="bi bi-award-fill"style="color:#f2bf27;"></i>
+                            <span>
+                                <strong>International Welding Engineer (IWE)</strong>
+                                – IIW
+                            </span>
+                        </li>
+
+                        <li>
+                            <i class="bi bi-award-fill"style="color:#f2bf27;"></i>
+                            <span>
+                                <strong>CSWIP 3.1 Welding Inspector</strong>
+                                – TWI
+                            </span>
+                        </li>
+
+                        <li>
+                            <i class="bi bi-award-fill"style="color:#f2bf27;"></i>
+                            <span>
+                                <strong>NDT Level II</strong>
+                            </span>
+                        </li>
+
+                        <li>
+                            <i class="bi bi-award-fill"style="color:#f2bf27;"></i>
+                            <span>
+                                <strong>Six Sigma Black Belt</strong>
+                            </span>
+                        </li>
+
+                        <li>
+                            <i class="bi bi-award-fill"style="color:#f2bf27;"></i>
+                            <span>
+                                <strong>ISO 9001:2015 Lead Auditor</strong>
+                            </span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 reveal reveal-delay-1">
+
+                <div class="experience-box">
+
+                    <h3>Industrial Experience</h3>
+
+                    <p>
+                        His multidisciplinary experience covers
+                        several major industrial sectors, providing
+                        a strong understanding of engineering
+                        requirements, quality expectations and
+                        operational challenges.
+                    </p>
+
+                    <div class="mt-4">
+
+                        <span class="industry-tag">Oil & Gas</span>
+
+                        <span class="industry-tag">Power Generation</span>
+
+                        <span class="industry-tag">Renewable Energy</span>
+
+                        <span class="industry-tag">Pressure Equipment</span>
+
+                        <span class="industry-tag">Heavy Fabrication</span>
+
+                        <span class="industry-tag">Industrial Manufacturing</span>
+
+                    </div>
+
+                    <hr style="margin:30px 0;">
+
+                    <p>
+                        The combination of engineering expertise
+                        and management education enables AIM Opex
+                        Solutions to approach industrial challenges
+                        from both technical and business perspectives.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GLOBAL OUTLOOK -->
+
+<section class="section-padding global-section">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6 reveal">
+
+                <span class="section-tag">Our Global Outlook</span>
+
+                <h2 class="section-title">
+                    Local Expertise.<br>
+                    Global Engineering Perspective.
+                </h2>
+
+                <p class="section-description mb-3">
+                    Based in India, AIM Opex Solutions is established
+                    with a global outlook, aiming to serve industrial
+                    clients and engineering professionals across
+                    domestic and international markets.
+                </p>
+
+                <p class="section-description">
+                    Our services are designed to support both
+                    on-site and remote engagements, including
+                    WPS and PQR development and review, welding
+                    documentation assessment, code compliance
+                    evaluation and quality management consultancy.
+                </p>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="row g-3">
+
+                    <div class="col-6 reveal">
+
+                        <div class="global-card">
+
+                            <i class="bi bi-globe2"></i>
+
+                            <h4>Global Reach</h4>
+
+                            <p>
+                                Supporting domestic and international
+                                engineering requirements.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-6 reveal reveal-delay-1">
+
+                        <div class="global-card">
+
+                            <i class="bi bi-laptop"></i>
+
+                            <h4>Remote Support</h4>
+
+                            <p>
+                                Flexible technical consultancy
+                                and documentation support.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-6 reveal">
+
+                        <div class="global-card">
+
+                            <i class="bi bi-building-gear"></i>
+
+                            <h4>Industrial Focus</h4>
+
+                            <p>
+                                Practical solutions for complex
+                                industrial environments.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-6 reveal reveal-delay-1">
+
+                        <div class="global-card">
+
+                            <i class="bi bi-people"></i>
+
+                            <h4>Knowledge Partner</h4>
+
+                            <p>
+                                Professional development and
+                                engineering knowledge sharing.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- VISION & MISSION -->
+
+<section class="section-padding vision-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+
+            <span class="section-tag">Our Direction</span>
+
+            <h2 class="section-title">Vision & Mission</h2>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-5 reveal">
+
+                <div class="vision-card">
+
+                    <i class="bi bi-eye"></i>
+
+                    <h3>Our Vision</h3>
+
+                    <p>
+                        To become a trusted global engineering
+                        consultancy and professional knowledge
+                        partner, enabling industries and individuals
+                        to achieve sustainable excellence.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-7 reveal reveal-delay-1">
+
+                <div class="vision-card">
+
+                    <i class="bi bi-bullseye"></i>
+
+                    <h3>Our Mission</h3>
+
+                    <ul>
+
+                        <li>
+                            Deliver practical, reliable and
+                            cost-effective engineering solutions.
+                        </li>
+
+                        <li>
+                            Help organisations improve quality,
+                            productivity and operational efficiency.
+                        </li>
+
+                        <li>
+                            Develop technically competent and
+                            industry-ready professionals.
+                        </li>
+
+                        <li>
+                            Make specialised engineering expertise
+                            accessible to enterprises of all sizes.
+                        </li>
+
+                        <li>
+                            Build sustainable professional
+                            relationships across international markets.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CORE VALUES -->
+
+<section class="section-padding values-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+
+            <span class="section-tag">What Guides Us</span>
+
+            <h2 class="section-title">Our Core Values</h2>
+
+            <p class="section-description mx-auto" style="max-width:600px;">
+                The principles that shape our approach
+                to engineering, consultancy and professional relationships.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4 reveal">
+
+                <div class="value-card">
+
+                    <i class="bi bi-shield-lock"></i>
+
+                    <h4>Technical Integrity</h4>
+
+                    <p>
+                        Decisions driven by engineering principles,
+                        international standards and objective evidence.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+
+                <div class="value-card">
+
+                    <i class="bi bi-gear-wide-connected"></i>
+
+                    <h4>Practical Excellence</h4>
+
+                    <p>
+                        Solutions that deliver results on the shop floor,
+                        not just on paper.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+
+                <div class="value-card">
+
+                    <i class="bi bi-person-check"></i>
+
+                    <h4>Customer Focus</h4>
+
+                    <p>
+                        Understanding customer requirements and
+                        delivering meaningful business value.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-6 reveal">
+
+                <div class="value-card">
+
+                    <i class="bi bi-arrow-repeat"></i>
+
+                    <h4>Continuous Improvement</h4>
+
+                    <p>
+                        Building sustainable systems rather
+                        than temporary fixes.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-6 reveal reveal-delay-1">
+
+                <div class="value-card">
+
+                    <i class="bi bi-hand-thumbs-up"></i>
+
+                    <h4>Professional Ethics</h4>
+
+                    <p>
+                        Maintaining confidentiality, transparency
+                        and accountability in every engagement.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COMMITMENT -->
+
+<section class="commitment-section">
+
+    <div class="container reveal">
+
+        <span class="section-tag">Our Commitment</span>
+
+        <h2 class="section-title">
+            Building a Better Standard of Engineering Excellence
+        </h2>
+
+        <p>
+            At AIM Opex Solutions, we believe that sustainable
+            industrial excellence is achieved through the right
+            combination of technical knowledge, practical experience,
+            disciplined processes and competent people.
+        </p>
+
+        <p class="commitment-tagline">
+            Helping businesses build better systems.<br>
+            Helping professionals build better careers.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta-section">
+
+    <div class="container">
+
+        <div class="row align-items-center g-4 reveal">
+
+            <div class="col-lg-8">
+
+                <h2 class="cta-title">
+                    Let's Discuss Your Engineering Requirements
+                </h2>
+
+                <p class="cta-description mt-3 mb-0">
+                    Connect with AIM Opex Solutions for
+                    engineering consultancy, technical support
+                    and professional training.
+                </p>
+
+            </div>
+
+            <div class="col-lg-4 text-lg-end">
+
+                <a href="contact.html" class="primary-btn">
+                    Get in Touch
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="main-footer">
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <div class="col-lg-5 col-md-6">
+
+                <a href="index.html" class="navbar-brand brand footer-brand">
+
+                    <div class="brand-symbol">AIM</div>
+
+                    <div>
+                        <div class="brand-name">AIM Opex Solutions</div>
+                        <div class="brand-subtitle">
+                            ENGINEERING · CONSULTANCY · TRAINING
+                        </div>
+                    </div>
+
+                </a>
+
+                <p class="footer-description">
+                    Specialised engineering consultancy, industrial
+                    technical support and professional technical
+                    education designed to support industry and
+                    engineering professionals.
+                </p>
+
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+
+                <h4 class="footer-heading">Quick Links</h4>
+
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
                 </ul>
 
             </div>
 
-        </div>
+            <div class="col-lg-2 col-md-6">
 
-    </nav>
+                <h4 class="footer-heading">Our Services</h4>
 
-
-    <!-- ================= HERO ================= -->
-
-    <section class="about-hero">
-
-        <div class="container">
-
-            <div class="hero-content reveal">
-
-                <div class="eyebrow">About AIM Opex Solutions</div>
-
-                <h1>
-                    Engineering Expertise.<br>
-                    <span>Industry Confidence.</span>
-                </h1>
-
-                <p>
-                    Bridging engineering knowledge and industrial requirements
-                    through specialised consultancy, technical support, and
-                    professional development solutions.
-                </p>
-
-                <div class="d-flex flex-wrap gap-3">
-
-                    <a href="services.html" class="btn btn-gold">
-                        Explore Our Services
-                        <i class="bi bi-arrow-right ms-2"></i>
-                    </a>
-
-                    <a href="contact.html" class="btn btn-outline-light-custom">
-                        Connect With Us
-                    </a>
-
-                </div>
+                <ul class="footer-links">
+                    <li><a href="services.html#consultancy">Engineering Consultancy</a></li>
+                    <li><a href="services.html#training">Technical Training</a></li>
+                    <li><a href="services.html#consultancy">Welding Engineering</a></li>
+                    <li><a href="services.html#training">CSWIP Coaching</a></li>
+                </ul>
 
             </div>
 
-        </div>
+            <div class="col-lg-3 col-md-6">
 
-        <div class="hero-bottom-line"></div>
+                <h4 class="footer-heading">Get In Touch</h4>
 
-    </section>
-
-
-    <!-- ================= COMPANY INTRO ================= -->
-
-    <section class="intro-section section-padding">
-
-        <div class="container">
-
-            <div class="row align-items-center g-5">
-
-                <div class="col-lg-6 reveal">
-
-                    <div class="intro-image-wrap">
-
-                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=85"
-                            class="intro-image"
-                            alt="Engineering professionals working on industrial technical activities">
-
-                        <div class="image-accent"></div>
-
-                    </div>
-
+                <div class="footer-contact-item">
+                    <i class="bi bi-envelope"></i>
+                    <span>
+                        Contact us for consultancy
+                        and training enquiries.
+                    </span>
                 </div>
 
-                <div class="col-lg-6 reveal delay-1">
-
-                    <div class="section-label">Who We Are</div>
-
-                    <h2 class="section-heading">
-                        A Technical Partner for Industrial Excellence
-                    </h2>
-
-                    <p class="section-description">
-                        AIM Opex Solutions provides specialised engineering
-                        consultancy, technical assistance, and industry-oriented
-                        training to support professionals and organisations
-                        across diverse industrial sectors.
-                    </p>
-
-                    <p class="section-description">
-                        Our focus is on practical engineering knowledge,
-                        technical integrity, applicable standards, and
-                        competency development. We aim to help organisations
-                        address technical challenges while enabling individuals
-                        to strengthen their professional expertise.
-                    </p>
-
-                    <p class="section-description">
-                        By connecting industry requirements with engineering
-                        understanding, we support informed decision-making,
-                        improved technical practices, and continuous learning.
-                    </p>
-
-                    <div class="intro-highlight">
-
-                        <h4>
-                            <i class="bi bi-shield-check me-2"></i>
-                            Knowledge. Expertise. Practical Support.
-                        </h4>
-
-                        <p>
-                            Our approach is built around understanding
-                            requirements, delivering relevant technical
-                            solutions, and supporting our clients with
-                            professional and dependable guidance.
-                        </p>
-
-                    </div>
-
+                <div class="footer-contact-item">
+                    <i class="bi bi-globe"></i>
+                    <span>Online & On-site Support</span>
                 </div>
 
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= EXPERTISE ================= -->
-
-    <section class="expertise-section section-padding">
-
-        <div class="container">
-
-            <div class="text-center mb-5 reveal">
-
-                <div class="section-label">Our Expertise</div>
-
-                <h2 class="section-heading">
-                    What We Bring to the Industry
-                </h2>
-
-                <p class="section-description mx-auto" style="max-width:700px;">
-                    Combining technical knowledge, industry understanding,
-                    and competency-based learning to serve industrial
-                    requirements and professional growth.
-                </p>
-
-            </div>
-
-            <div class="row g-4">
-
-                <div class="col-md-6 col-lg-4 reveal">
-
-                    <div class="expertise-card">
-
-                        <div class="expertise-icon">
-                            <i class="bi bi-gear-wide-connected"></i>
-                        </div>
-
-                        <h4>Engineering Consultancy</h4>
-
-                        <p>
-                            Engineering guidance, technical review, welding
-                            documentation, qualification support, and
-                            industrial problem-solving assistance.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="col-md-6 col-lg-4 reveal delay-1">
-
-                    <div class="expertise-card">
-
-                        <div class="expertise-icon">
-                            <i class="bi bi-journal-check"></i>
-                        </div>
-
-                        <h4>Codes & Standards</h4>
-
-                        <p>
-                            Technical understanding and interpretation of
-                            relevant industry codes, standards, specifications,
-                            and quality requirements.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="col-md-6 col-lg-4 reveal delay-2">
-
-                    <div class="expertise-card">
-
-                        <div class="expertise-icon">
-                            <i class="bi bi-person-workspace"></i>
-                        </div>
-
-                        <h4>Professional Training</h4>
-
-                        <p>
-                            Industry-oriented education, technical coaching,
-                            skill development, and professional learning
-                            programmes.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="col-md-6 col-lg-4 reveal">
-
-                    <div class="expertise-card">
-
-                        <div class="expertise-icon">
-                            <i class="bi bi-wrench-adjustable-circle"></i>
-                        </div>
-
-                        <h4>Welding Engineering</h4>
-
-                        <p>
-                            Support in welding processes, procedure
-                            qualification, welder qualification, inspection
-                            requirements, and welding quality.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="col-md-6 col-lg-4 reveal delay-1">
-
-                    <div class="expertise-card">
-
-                        <div class="expertise-icon">
-                            <i class="bi bi-search"></i>
-                        </div>
-
-                        <h4>Inspection & NDT</h4>
-
-                        <p>
-                            Technical learning and support covering
-                            inspection practices, quality assurance,
-                            non-destructive testing fundamentals,
-                            and inspection-related competencies.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="col-md-6 col-lg-4 reveal delay-2">
-
-                    <div class="expertise-card">
-
-                        <div class="expertise-icon">
-                            <i class="bi bi-lightbulb"></i>
-                        </div>
-
-                        <h4>Practical Knowledge</h4>
-
-                        <p>
-                            Translating engineering concepts and technical
-                            requirements into practical understanding
-                            relevant to projects, workplaces, and careers.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= MISSION & VISION ================= -->
-
-    <section class="mission-section section-padding">
-
-        <div class="container">
-
-            <div class="row mb-5 reveal">
-
-                <div class="col-lg-7">
-
-                    <div class="section-label">Our Purpose</div>
-
-                    <h2 class="section-heading">
-                        Building Technical Capability.<br>
-                        Supporting Better Outcomes.
-                    </h2>
-
-                    <p class="section-description">
-                        We believe engineering expertise and continuous
-                        learning are essential for quality, safety,
-                        reliability, and professional growth.
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="row g-4">
-
-                <div class="col-md-6 reveal">
-
-                    <div class="mission-card">
-
-                        <i class="bi bi-bullseye"></i>
-
-                        <h3>Our Mission</h3>
-
-                        <p>
-                            To provide dependable engineering consultancy,
-                            meaningful technical support, and accessible
-                            industry-oriented education that helps businesses
-                            address technical requirements and enables
-                            professionals to develop their knowledge,
-                            skills, and confidence.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="col-md-6 reveal delay-1">
-
-                    <div class="mission-card">
-
-                        <i class="bi bi-eye"></i>
-
-                        <h3>Our Vision</h3>
-
-                        <p>
-                            To become a trusted technical partner recognised
-                            for engineering knowledge, professional integrity,
-                            practical solutions, and a commitment to continuous
-                            improvement across industrial sectors.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= VALUES ================= -->
-
-    <section class="values-section section-padding">
-
-        <div class="container">
-
-            <div class="row align-items-center g-5">
-
-                <div class="col-lg-6 reveal">
-
-                    <div class="section-label">Our Core Values</div>
-
-                    <h2 class="section-heading">
-                        The Principles Behind Our Work
-                    </h2>
-
-                    <p class="section-description mb-4">
-                        Every engagement is guided by a commitment to
-                        responsible engineering, meaningful communication,
-                        and practical value.
-                    </p>
-
-                    <div class="value-item">
-
-                        <div class="value-number">01</div>
-
-                        <div>
-                            <h4>Technical Integrity</h4>
-                            <p>
-                                Maintaining professional honesty,
-                                technical accuracy, and respect for
-                                applicable requirements.
-                            </p>
-                        </div>
-
-                    </div>
-
-                    <div class="value-item">
-
-                        <div class="value-number">02</div>
-
-                        <div>
-                            <h4>Quality & Reliability</h4>
-                            <p>
-                                Delivering thoughtful, dependable,
-                                and quality-focused technical support.
-                            </p>
-                        </div>
-
-                    </div>
-
-                    <div class="value-item">
-
-                        <div class="value-number">03</div>
-
-                        <div>
-                            <h4>Continuous Learning</h4>
-                            <p>
-                                Encouraging knowledge development,
-                                skill enhancement, and professional growth.
-                            </p>
-                        </div>
-
-                    </div>
-
-                    <div class="value-item">
-
-                        <div class="value-number">04</div>
-
-                        <div>
-                            <h4>Client-Focused Approach</h4>
-                            <p>
-                                Understanding individual project and
-                                training requirements before recommending
-                                relevant solutions.
-                            </p>
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <div class="col-lg-6 reveal delay-1">
-
-                    <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=85"
-                        alt="Industrial engineering and technical professional at work"
-                        class="values-image">
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= INDUSTRIES ================= -->
-
-    <section class="industries-section section-padding">
-
-        <div class="container">
-
-            <div class="text-center mb-5 reveal">
-
-                <div class="section-label">Industries We Support</div>
-
-                <h2 class="section-heading">
-                    Across Critical Industrial Sectors
-                </h2>
-
-                <p class="section-description mx-auto" style="max-width:700px;">
-                    Our consultancy and technical learning services
-                    are designed to support a wide range of engineering
-                    and industrial environments.
-                </p>
-
-            </div>
-
-            <div class="row g-3">
-
-                <div class="col-6 col-md-4 col-lg-3 reveal">
-
-                    <div class="industry-box">
-
-                        <i class="bi bi-fuel-pump"></i>
-
-                        <h5>Oil & Gas</h5>
-
-                    </div>
-
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3 reveal delay-1">
-
-                    <div class="industry-box">
-
-                        <i class="bi bi-building-gear"></i>
-
-                        <h5>EPC Projects</h5>
-
-                    </div>
-
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3 reveal delay-2">
-
-                    <div class="industry-box">
-
-                        <i class="bi bi-lightning-charge"></i>
-
-                        <h5>Power</h5>
-
-                    </div>
-
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3 reveal delay-3">
-
-                    <div class="industry-box">
-
-                        <i class="bi bi-radioactive"></i>
-
-                        <h5>Nuclear Energy</h5>
-
-                    </div>
-
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3 reveal">
-
-                    <div class="industry-box">
-
-                        <i class="bi bi-wind"></i>
-
-                        <h5>Wind Energy</h5>
-
-                    </div>
-
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3 reveal delay-1">
-
-                    <div class="industry-box">
-
-                        <i class="bi bi-train-front"></i>
-
-                        <h5>Railway</h5>
-
-                    </div>
-
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3 reveal delay-2">
-
-                    <div class="industry-box">
-
-                        <i class="bi bi-factory"></i>
-
-                        <h5>Manufacturing</h5>
-
-                    </div>
-
-                </div>
-
-                <div class="col-6 col-md-4 col-lg-3 reveal delay-3">
-
-                    <div class="industry-box">
-
-                        <i class="bi bi-hammer"></i>
-
-                        <h5>Industrial Projects</h5>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CTA ================= -->
-
-    <section class="cta-section text-center">
-
-        <div class="container reveal">
-
-            <div class="section-label">Let's Work Together</div>
-
-            <h2>
-                Looking for Technical Expertise<br>
-                or Professional Training?
-            </h2>
-
-            <p>
-                Whether you need engineering consultancy, welding technical
-                support, or industry-oriented training, we are ready to
-                understand your requirements and help you identify the
-                right solution.
-            </p>
-
-            <div class="d-flex justify-content-center flex-wrap gap-3">
-
-                <a href="contact.html?enquiry=consultancy" class="btn btn-gold">
-                    Request a Consultation
-                    <i class="bi bi-arrow-right ms-2"></i>
-                </a>
-
-                <a href="contact.html?enquiry=training" class="btn btn-outline-light-custom">
-                    Enquire About Training
+                <a href="contact.html" class="text-link" style="color:var(--red-light);">
+                    Send an Enquiry
+                    <i class="bi bi-arrow-right"></i>
                 </a>
 
             </div>
 
         </div>
 
-    </section>
+        <div class="footer-bottom">
 
+            <div class="row align-items-center">
 
-    <!-- ================= FOOTER ================= -->
+                <div class="col-md-6">
 
-    <footer>
-
-        <div class="container">
-
-            <div class="row g-4">
-
-                <!-- Brand -->
-
-                <div class="col-lg-4 col-md-6">
-
-                    <a href="index.html" class="brand-logo">
-
-                        <div class="brand-mark">AIM</div>
-
-                        <div class="brand-name">
-                            AIM Opex Solutions
-                            <small>ENGINEERING & TECHNICAL SERVICES</small>
-                        </div>
-
-                    </a>
-
-                    <p class="footer-about">
-                        Engineering consultancy and industry-oriented
-                        technical education designed to support industrial
-                        excellence and professional development.
+                    <p>
+                        © <span id="currentYear"></span> AIM Opex Solutions.
+                        All rights reserved.
                     </p>
 
                 </div>
 
+                <div class="col-md-6">
 
-                <!-- Quick Links -->
-
-                <div class="col-lg-2 col-md-6">
-
-                    <h5 class="footer-heading">Quick Links</h5>
-
-                    <ul class="footer-links">
-
-                        <li><a href="index.html">Home</a></li>
-
-                        <li><a href="about.html">About Us</a></li>
-
-                        <li><a href="services.html">Services</a></li>
-
-                        <li><a href="contact.html">Contact Us</a></li>
-
-                    </ul>
-
-                </div>
-
-
-                <!-- Services -->
-
-                <div class="col-lg-3 col-md-6">
-
-                    <h5 class="footer-heading">Our Services</h5>
-
-                    <ul class="footer-links">
-
-                        <li>
-                            <a href="services.html#consultancy">
-                                Engineering Consultancy
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="services.html#training">
-                                Technical Training
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="services.html">
-                                Welding Engineering
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="services.html">
-                                Inspection & NDT
-                            </a>
-                        </li>
-
-                    </ul>
-
-                </div>
-
-
-                <!-- Contact -->
-
-                <div class="col-lg-3 col-md-6">
-
-                    <h5 class="footer-heading">Contact</h5>
-
-                    <div class="footer-contact">
-
-                        <p>
-                            <i class="bi bi-envelope"></i>
-                            <a href="mailto:info@aimopexsolutions.com"
-                                class="footer-links"
-                                style="color:inherit;">
-                                info@aimopexsolutions.com
-                            </a>
-                        </p>
-
-                        <p>
-                            <i class="bi bi-chat-dots"></i>
-                            For consultancy & training enquiries
-                        </p>
-
-                        <a href="contact.html" class="btn btn-gold mt-2">
-                            Contact Us
-                        </a>
-
+                    <div class="footer-bottom-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="services.html">Services</a>
+                        <a href="contact.html">Contact</a>
                     </div>
 
                 </div>
 
             </div>
 
-
-            <!-- Footer Bottom -->
-
-            <div class="footer-bottom">
-
-                <p>
-                    &copy; <span id="currentYear"></span>
-                    AIM Opex Solutions. All Rights Reserved.
-                </p>
-
-                <p>
-                    Engineering Knowledge | Industrial Support | Professional Learning
-                </p>
-
-            </div>
-
         </div>
 
-    </footer>
+    </div>
+
+</footer>
 
 
-    <!-- ================= BACK TO TOP ================= -->
+<!-- BACK TO TOP -->
 
-    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">
+<a href="#" class="back-to-top" id="backToTop"
+    aria-label="Back to top">
 
-        <i class="bi bi-arrow-up"></i>
+    <i class="bi bi-arrow-up"></i>
 
-    </a>
-
-
-    <!-- ================= JAVASCRIPT ================= -->
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-    <script>
-
-        document.addEventListener("DOMContentLoaded", function () {
-
-            // Footer Year
-            document.getElementById("currentYear").textContent =
-                new Date().getFullYear();
+</a>
 
 
-            // Navbar Scroll Effect
-            const navbar = document.querySelector(".navbar");
+<!-- BOOTSTRAP JS -->
 
-            function handleNavbar() {
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-                if (window.scrollY > 50) {
-                    navbar.classList.add("scrolled");
-                } else {
-                    navbar.classList.remove("scrolled");
-                }
+
+<!-- CUSTOM JS -->
+
+<script>
+
+    // Navbar scroll effect
+
+    const navbar = document.getElementById("mainNavbar");
+
+    window.addEventListener("scroll", () => {
+
+        if (window.scrollY > 40) {
+            navbar.classList.add("scrolled");
+        } else {
+            navbar.classList.remove("scrolled");
+        }
+
+    });
+
+
+    // Back to top
+
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+
+        if (window.scrollY > 450) {
+            backToTop.classList.add("show");
+        } else {
+            backToTop.classList.remove("show");
+        }
+
+    });
+
+    backToTop.addEventListener("click", (event) => {
+
+        event.preventDefault();
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    });
+
+
+    // Current year
+
+    document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+
+
+    // Scroll reveal
+
+    const revealElements = document.querySelectorAll(".reveal");
+
+    const revealObserver = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("active");
+
+                revealObserver.unobserve(entry.target);
 
             }
 
-            window.addEventListener("scroll", handleNavbar);
+        });
 
-            handleNavbar();
+    }, {
+        threshold: 0.12
+    });
 
-
-            // Back To Top
-            const backToTop = document.getElementById("backToTop");
-
-            window.addEventListener("scroll", function () {
-
-                if (window.scrollY > 400) {
-                    backToTop.classList.add("show");
-                } else {
-                    backToTop.classList.remove("show");
-                }
-
-            });
-
-            backToTop.addEventListener("click", function (e) {
-
-                e.preventDefault();
-
-                window.scrollTo({
-                    top: 0,
-                    behavior: "smooth"
-                });
-
-            });
+    revealElements.forEach(element => {
+        revealObserver.observe(element);
+    });
 
 
-            // Mobile Navbar Close
-            document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
+    // Close mobile navbar after clicking a link
 
-                link.addEventListener("click", function () {
+    document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
 
-                    const navbarCollapse =
-                        document.querySelector(".navbar-collapse");
+        link.addEventListener("click", () => {
 
-                    if (navbarCollapse.classList.contains("show")) {
+            const menu = document.getElementById("navbarMenu");
 
-                        const bsCollapse =
-                            bootstrap.Collapse.getOrCreateInstance(navbarCollapse);
+            if (menu.classList.contains("show")) {
 
-                        bsCollapse.hide();
+                const collapseInstance =
+                    bootstrap.Collapse.getOrCreateInstance(menu);
 
-                    }
+                collapseInstance.hide();
 
-                });
-
-            });
-
-
-            // Scroll Reveal Animation
-            const revealElements = document.querySelectorAll(".reveal");
-
-            const revealObserver = new IntersectionObserver((entries) => {
-
-                entries.forEach(entry => {
-
-                    if (entry.isIntersecting) {
-
-                        entry.target.classList.add("active");
-
-                        revealObserver.unobserve(entry.target);
-
-                    }
-
-                });
-
-            }, {
-                threshold: 0.12
-            });
-
-            revealElements.forEach(element => {
-
-                revealObserver.observe(element);
-
-            });
+            }
 
         });
 
-    </script>
+    });
+
+</script>
 
 </body>
 </html>
